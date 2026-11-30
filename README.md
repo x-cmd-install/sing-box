@@ -38,7 +38,7 @@ Total: **203,116** lines of code across **1265** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 40,421 · **Forks**: 5,008 · **Open issues**: 3,584 · **Contributors**: 110
+- **Stars**: 40,459 · **Forks**: 5,011 · **Open issues**: 3,584 · **Contributors**: 110
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **203,116** lines of code across **1265** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 4 | 0 | 0 | 14 | 55 | 184 |
-| last60d | 2026-09-30 | 10 | 0 | 0 | 35 | 112 | 274 |
-| 90d | 2026-08-31 | 22 | 0 | 0 | 59 | 206 | 370 |
-| last180d | 2026-06-02 | 70 | 10 | 17 | 197 | 265 | 680 |
-| 360d | 2025-12-04 | 100 | 27 | 37 | 506 | 313 | 1048 |
-| last720d | 2024-12-09 | 100 | 91 | 37 | 1386 | 369 | 1569 |
+| 30d | 2026-10-31 | 4 | 0 | 0 | 14 | 52 | 184 |
+| last60d | 2026-10-01 | 10 | 0 | 0 | 35 | 111 | 274 |
+| 90d | 2026-09-01 | 21 | 0 | 0 | 57 | 199 | 370 |
+| last180d | 2026-06-03 | 69 | 10 | 17 | 195 | 265 | 680 |
+| 360d | 2025-12-05 | 100 | 27 | 37 | 506 | 313 | 1048 |
+| last720d | 2024-12-10 | 100 | 91 | 37 | 1382 | 369 | 1568 |
 
 ## Release assets
 
@@ -237,4 +237,4 @@ Install metadata for sing-box lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:45:30Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T09:11:17Z._
