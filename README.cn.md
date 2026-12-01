@@ -14,12 +14,12 @@ x install sing-box
 
 ## 代码洞察
 
-合计: **203,116** 行代码（覆盖前 5 种语言、共 **1265** 个文件）。
+合计: **203,988** 行代码（覆盖前 5 种语言、共 **1265** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 179,320 | 3,405 | 18,040 | 1235 |
-| Json | 18,797 | 0 | 0 | 20 |
+| Go | 180,204 | 3,398 | 18,106 | 1235 |
+| Json | 18,785 | 0 | 0 | 20 |
 | Bash | 1,289 | 41 | 250 | 1 |
 | ObjectiveC | 1,203 | 3 | 88 | 4 |
 | Protobuf | 949 | 3 | 168 | 5 |
@@ -32,201 +32,201 @@ x install sing-box
 
 ## 发布
 
-- **最新版本**: `v1.15.0-alpha.15` (2026-11-28)
-- **最近提交**: 2026-11-29
+- **最新版本**: `v1.15.0-alpha.16` (2026-12-01)
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 168 个
 
 ## 流行度
 
-- **Star**: 40,459 · **Fork**: 5,011 · **开放 issue**: 3,584 · **贡献者**: 110
+- **Star**: 40,501 · **Fork**: 5,026 · **开放 issue**: 3,584 · **贡献者**: 110
 
 ## 累计统计
 
-- **发布数**: 612 · **已合并 PR**: 211 · **开放 PR**: 37 · **已关闭 issue**: 3188 · **开放 issue**: 396 · **提交数**: 3091
+- **发布数**: 614 · **已合并 PR**: 211 · **开放 PR**: 35 · **已关闭 issue**: 3188 · **开放 issue**: 396 · **提交数**: 3119
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 4 | 0 | 0 | 14 | 52 | 184 |
-| last60d | 2026-10-01 | 10 | 0 | 0 | 35 | 111 | 274 |
-| 90d | 2026-09-01 | 21 | 0 | 0 | 57 | 199 | 370 |
-| last180d | 2026-06-03 | 69 | 10 | 17 | 195 | 265 | 680 |
-| 360d | 2025-12-05 | 100 | 27 | 37 | 506 | 313 | 1048 |
-| last720d | 2024-12-10 | 100 | 91 | 37 | 1382 | 369 | 1568 |
+| 30d | 2026-11-01 | 6 | 0 | 0 | 13 | 51 | 214 |
+| last60d | 2026-10-02 | 12 | 0 | 0 | 34 | 110 | 303 |
+| 90d | 2026-09-02 | 23 | 0 | 0 | 57 | 197 | 398 |
+| last180d | 2026-06-04 | 71 | 10 | 16 | 191 | 265 | 708 |
+| 360d | 2025-12-06 | 100 | 27 | 35 | 501 | 313 | 1076 |
+| last720d | 2024-12-11 | 100 | 91 | 35 | 1381 | 369 | 1594 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [SFA-1.14.6-arm64-v8a.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFA-1.14.6-arm64-v8a.apk) | 35.3 MiB | `other` |
-| [SFA-1.14.6-armeabi-v7a.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFA-1.14.6-armeabi-v7a.apk) | 35.1 MiB | `other` |
-| [SFA-1.14.6-legacy-android-5-arm64-v8a.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFA-1.14.6-legacy-android-5-arm64-v8a.apk) | 29.9 MiB | `other` |
-| [SFA-1.14.6-legacy-android-5-armeabi-v7a.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFA-1.14.6-legacy-android-5-armeabi-v7a.apk) | 30.5 MiB | `other` |
-| [SFA-1.14.6-legacy-android-5-universal.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFA-1.14.6-legacy-android-5-universal.apk) | 102.4 MiB | `other` |
-| [SFA-1.14.6-legacy-android-5-x86.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFA-1.14.6-legacy-android-5-x86.apk) | 32.4 MiB | `other` |
-| [SFA-1.14.6-legacy-android-5-x86_64.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFA-1.14.6-legacy-android-5-x86_64.apk) | 31.6 MiB | `other` |
-| [SFA-1.14.6-universal.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFA-1.14.6-universal.apk) | 122.6 MiB | `other` |
-| [SFA-1.14.6-x86.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFA-1.14.6-x86.apk) | 38.1 MiB | `other` |
-| [SFA-1.14.6-x86_64.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFA-1.14.6-x86_64.apk) | 37.1 MiB | `other` |
-| [SFA-version-metadata.json](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFA-version-metadata.json) | 54 B | `other` |
-| [SFI-1.14.6-iphoneos-arm64.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFI-1.14.6-iphoneos-arm64.deb) | 28.8 MiB | `other` |
-| [SFI-1.14.6-iphoneos-arm64e.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFI-1.14.6-iphoneos-arm64e.deb) | 28.8 MiB | `other` |
-| [SFL-1.14.6-aarch64.pkg.tar.zst](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFL-1.14.6-aarch64.pkg.tar.zst) | 114.4 MiB | `other` |
-| [SFL-1.14.6-aarch64.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFL-1.14.6-aarch64.rpm) | 99.8 MiB | `other` |
-| [SFL-1.14.6-amd64.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFL-1.14.6-amd64.deb) | 107.7 MiB | `other` |
-| [SFL-1.14.6-arm64.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFL-1.14.6-arm64.deb) | 99.8 MiB | `other` |
-| [SFL-1.14.6-armv7l.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFL-1.14.6-armv7l.deb) | 104.5 MiB | `other` |
-| [SFL-1.14.6-armv7l.pkg.tar.zst](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFL-1.14.6-armv7l.pkg.tar.zst) | 117.6 MiB | `other` |
-| [SFL-1.14.6-armv7l.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFL-1.14.6-armv7l.rpm) | 104.5 MiB | `other` |
-| [SFL-1.14.6-x64.pkg.tar.zst](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFL-1.14.6-x64.pkg.tar.zst) | 116.9 MiB | `other` |
-| [SFL-1.14.6-x86_64.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFL-1.14.6-x86_64.rpm) | 107.7 MiB | `other` |
-| [SFM-1.14.6-Apple.pkg](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFM-1.14.6-Apple.pkg) | 46.3 MiB | `other` |
-| [SFM-1.14.6-Intel.pkg](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFM-1.14.6-Intel.pkg) | 54.4 MiB | `other` |
-| [SFM-1.14.6-Universal.pkg](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFM-1.14.6-Universal.pkg) | 99.3 MiB | `other` |
-| [SFM-1.14.6.dSYMs.zip](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFM-1.14.6.dSYMs.zip) | 26.9 MiB | `other` |
-| [SFW-1.14.6-arm64.exe](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFW-1.14.6-arm64.exe) | 113.1 MiB | `other` |
-| [SFW-1.14.6-x64.exe](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFW-1.14.6-x64.exe) | 110.2 MiB | `other` |
-| [SFW-1.14.6-x86.exe](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/SFW-1.14.6-x86.exe) | 94.8 MiB | `other` |
-| [sing-box-1.14.6-android-386.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-android-386.tar.gz) | 27.3 MiB | `native/unknown` |
-| [sing-box-1.14.6-android-amd64.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-android-amd64.tar.gz) | 26.4 MiB | `native/linux/x64` |
-| [sing-box-1.14.6-android-arm.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-android-arm.tar.gz) | 25.0 MiB | `native/linux/arm` |
-| [sing-box-1.14.6-android-arm64.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-android-arm64.tar.gz) | 24.5 MiB | `native/linux/arm64` |
-| [sing-box-1.14.6-darwin-amd64-legacy-macos-10.13.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-darwin-amd64-legacy-macos-10.13.tar.gz) | 25.0 MiB | `native/darwin/x64` |
-| [sing-box-1.14.6-darwin-amd64.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-darwin-amd64.tar.gz) | 30.3 MiB | `native/darwin/x64` |
-| [sing-box-1.14.6-darwin-arm64.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-darwin-arm64.tar.gz) | 28.1 MiB | `native/darwin/arm64` |
-| [sing-box-1.14.6-linux-386-glibc.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-386-glibc.tar.gz) | 30.1 MiB | `native/unknown` |
-| [sing-box-1.14.6-linux-386-musl.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-386-musl.tar.gz) | 30.1 MiB | `native/unknown` |
-| [sing-box-1.14.6-linux-386-softfloat.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-386-softfloat.tar.gz) | 24.7 MiB | `native/unknown` |
-| [sing-box-1.14.6-linux-386.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-386.tar.gz) | 24.7 MiB | `native/unknown` |
-| [sing-box-1.14.6-linux-amd64-glibc.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-amd64-glibc.tar.gz) | 31.3 MiB | `native/linux/x64` |
-| [sing-box-1.14.6-linux-amd64-musl.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-amd64-musl.tar.gz) | 31.4 MiB | `native/linux/x64/musl` |
-| [sing-box-1.14.6-linux-amd64.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-amd64.tar.gz) | 30.5 MiB | `native/linux/x64` |
-| [sing-box-1.14.6-linux-arm64-glibc.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-arm64-glibc.tar.gz) | 28.6 MiB | `native/linux/arm64` |
-| [sing-box-1.14.6-linux-arm64-musl.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-arm64-musl.tar.gz) | 28.7 MiB | `native/linux/arm64/musl` |
-| [sing-box-1.14.6-linux-arm64.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-arm64.tar.gz) | 28.0 MiB | `native/linux/arm64` |
-| [sing-box-1.14.6-linux-armv5.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-armv5.tar.gz) | 24.3 MiB | `native/linux/arm` |
-| [sing-box-1.14.6-linux-armv6.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-armv6.tar.gz) | 24.3 MiB | `native/linux/arm` |
-| [sing-box-1.14.6-linux-armv7-glibc.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-armv7-glibc.tar.gz) | 28.8 MiB | `native/linux/arm` |
-| [sing-box-1.14.6-linux-armv7-musl.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-armv7-musl.tar.gz) | 28.8 MiB | `native/linux/arm/musl` |
-| [sing-box-1.14.6-linux-armv7.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-armv7.tar.gz) | 24.3 MiB | `native/linux/arm` |
-| [sing-box-1.14.6-linux-loong64-glibc.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-loong64-glibc.tar.gz) | 30.2 MiB | `native/unknown` |
-| [sing-box-1.14.6-linux-loong64-musl.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-loong64-musl.tar.gz) | 30.2 MiB | `native/unknown` |
-| [sing-box-1.14.6-linux-loong64.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-loong64.tar.gz) | 25.1 MiB | `native/unknown` |
-| [sing-box-1.14.6-linux-mips-softfloat.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-mips-softfloat.tar.gz) | 23.6 MiB | `native/unknown` |
-| [sing-box-1.14.6-linux-mips64-softfloat.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-mips64-softfloat.tar.gz) | 23.0 MiB | `native/unknown` |
-| [sing-box-1.14.6-linux-mips64le-glibc.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-mips64le-glibc.tar.gz) | 28.0 MiB | `native/unknown` |
-| [sing-box-1.14.6-linux-mips64le-softfloat.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-mips64le-softfloat.tar.gz) | 22.4 MiB | `native/unknown` |
-| [sing-box-1.14.6-linux-mips64le.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-mips64le.tar.gz) | 22.4 MiB | `native/unknown` |
-| [sing-box-1.14.6-linux-mipsle-glibc.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-mipsle-glibc.tar.gz) | 29.0 MiB | `native/unknown` |
-| [sing-box-1.14.6-linux-mipsle-softfloat-musl.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-mipsle-softfloat-musl.tar.gz) | 29.1 MiB | `native/unknown` |
-| [sing-box-1.14.6-linux-mipsle-softfloat.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-mipsle-softfloat.tar.gz) | 23.1 MiB | `native/unknown` |
-| [sing-box-1.14.6-linux-mipsle.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-mipsle.tar.gz) | 23.1 MiB | `native/unknown` |
-| [sing-box-1.14.6-linux-ppc64le.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-ppc64le.tar.gz) | 23.8 MiB | `native/unknown` |
-| [sing-box-1.14.6-linux-riscv64-glibc.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-riscv64-glibc.tar.gz) | 29.3 MiB | `native/linux/riscv64` |
-| [sing-box-1.14.6-linux-riscv64-musl.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-riscv64-musl.tar.gz) | 29.3 MiB | `native/linux/riscv64/musl` |
-| [sing-box-1.14.6-linux-riscv64.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-riscv64.tar.gz) | 24.6 MiB | `native/linux/riscv64` |
-| [sing-box-1.14.6-linux-s390x.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-linux-s390x.tar.gz) | 25.7 MiB | `native/unknown` |
-| [sing-box-1.14.6-windows-386-legacy-windows-7.zip](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-windows-386-legacy-windows-7.zip) | 24.8 MiB | `native/win/x64` |
-| [sing-box-1.14.6-windows-386.zip](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-windows-386.zip) | 25.5 MiB | `native/win/x64` |
-| [sing-box-1.14.6-windows-amd64-legacy-windows-7.zip](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-windows-amd64-legacy-windows-7.zip) | 25.8 MiB | `native/win/x64` |
-| [sing-box-1.14.6-windows-amd64.zip](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-windows-amd64.zip) | 31.6 MiB | `native/win/x64` |
-| [sing-box-1.14.6-windows-arm64.zip](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box-1.14.6-windows-arm64.zip) | 28.3 MiB | `native/win/arm64` |
-| [sing-box_1.14.6_linux_aarch64.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_aarch64.apk) | 28.5 MiB | `native/linux/arm64` |
-| [sing-box_1.14.6_linux_aarch64.pkg.tar.zst](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_aarch64.pkg.tar.zst) | 27.6 MiB | `native/linux/arm64` |
-| [sing-box_1.14.6_linux_aarch64.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_aarch64.rpm) | 28.5 MiB | `native/linux/arm64` |
-| [sing-box_1.14.6_linux_amd64.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_amd64.deb) | 31.1 MiB | `native/linux/x64` |
-| [sing-box_1.14.6_linux_arm64.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_arm64.deb) | 28.5 MiB | `native/linux/arm64` |
-| [sing-box_1.14.6_linux_armel.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_armel.deb) | 24.1 MiB | `native/linux/arm` |
-| [sing-box_1.14.6_linux_armhf.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_armhf.deb) | 28.6 MiB | `native/linux/arm` |
-| [sing-box_1.14.6_linux_armv6hl.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_armv6hl.rpm) | 24.1 MiB | `native/linux/arm` |
-| [sing-box_1.14.6_linux_armv7.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_armv7.apk) | 28.5 MiB | `native/linux/arm` |
-| [sing-box_1.14.6_linux_armv7hl.pkg.tar.zst](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_armv7hl.pkg.tar.zst) | 27.8 MiB | `native/linux/arm` |
-| [sing-box_1.14.6_linux_armv7hl.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_armv7hl.rpm) | 28.6 MiB | `native/linux/arm` |
-| [sing-box_1.14.6_linux_i386.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_i386.deb) | 29.9 MiB | `native/linux/x86` |
-| [sing-box_1.14.6_linux_i386.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_i386.rpm) | 29.8 MiB | `native/linux/x86` |
-| [sing-box_1.14.6_linux_loongarch64.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_loongarch64.apk) | 30.0 MiB | `other` |
-| [sing-box_1.14.6_linux_loongarch64.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_loongarch64.deb) | 30.1 MiB | `other` |
-| [sing-box_1.14.6_linux_loongarch64.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_loongarch64.rpm) | 30.0 MiB | `other` |
-| [sing-box_1.14.6_linux_mips64el.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_mips64el.deb) | 27.7 MiB | `other` |
-| [sing-box_1.14.6_linux_mips64el.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_mips64el.rpm) | 27.6 MiB | `other` |
-| [sing-box_1.14.6_linux_mipsel.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_mipsel.deb) | 28.8 MiB | `other` |
-| [sing-box_1.14.6_linux_mipsel.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_mipsel.rpm) | 28.7 MiB | `other` |
-| [sing-box_1.14.6_linux_ppc64el.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_ppc64el.deb) | 23.7 MiB | `runtime/deb/ppc64el` |
-| [sing-box_1.14.6_linux_ppc64le.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_ppc64le.rpm) | 23.6 MiB | `other` |
-| [sing-box_1.14.6_linux_riscv64.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_riscv64.apk) | 29.1 MiB | `native/linux/riscv64` |
-| [sing-box_1.14.6_linux_riscv64.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_riscv64.deb) | 29.2 MiB | `native/linux/riscv64` |
-| [sing-box_1.14.6_linux_riscv64.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_riscv64.rpm) | 29.2 MiB | `native/linux/riscv64` |
-| [sing-box_1.14.6_linux_s390x.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_s390x.deb) | 25.3 MiB | `runtime/deb/s390x` |
-| [sing-box_1.14.6_linux_s390x.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_s390x.rpm) | 25.2 MiB | `other` |
-| [sing-box_1.14.6_linux_x86.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_x86.apk) | 29.8 MiB | `other` |
-| [sing-box_1.14.6_linux_x86_64.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_x86_64.apk) | 31.1 MiB | `native/linux/x64` |
-| [sing-box_1.14.6_linux_x86_64.pkg.tar.zst](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_x86_64.pkg.tar.zst) | 30.3 MiB | `native/linux/x64` |
-| [sing-box_1.14.6_linux_x86_64.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_linux_x86_64.rpm) | 31.1 MiB | `native/linux/x64` |
-| [sing-box_1.14.6_openwrt_aarch64_cortex-a53.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_aarch64_cortex-a53.apk) | 28.5 MiB | `other` |
-| [sing-box_1.14.6_openwrt_aarch64_cortex-a53.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_aarch64_cortex-a53.ipk) | 28.4 MiB | `other` |
-| [sing-box_1.14.6_openwrt_aarch64_cortex-a72.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_aarch64_cortex-a72.apk) | 28.5 MiB | `other` |
-| [sing-box_1.14.6_openwrt_aarch64_cortex-a72.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_aarch64_cortex-a72.ipk) | 28.4 MiB | `other` |
-| [sing-box_1.14.6_openwrt_aarch64_cortex-a76.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_aarch64_cortex-a76.apk) | 28.5 MiB | `other` |
-| [sing-box_1.14.6_openwrt_aarch64_cortex-a76.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_aarch64_cortex-a76.ipk) | 28.4 MiB | `other` |
-| [sing-box_1.14.6_openwrt_aarch64_generic.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_aarch64_generic.apk) | 28.5 MiB | `other` |
-| [sing-box_1.14.6_openwrt_aarch64_generic.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_aarch64_generic.ipk) | 28.4 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_arm1176jzf-s_vfp.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_arm1176jzf-s_vfp.apk) | 24.1 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_arm1176jzf-s_vfp.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_arm1176jzf-s_vfp.ipk) | 24.1 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_arm926ej-s.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_arm926ej-s.apk) | 24.1 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_arm926ej-s.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_arm926ej-s.ipk) | 24.1 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_cortex-a15_neon-vfpv4.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_cortex-a15_neon-vfpv4.apk) | 28.5 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_cortex-a15_neon-vfpv4.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_cortex-a15_neon-vfpv4.ipk) | 28.6 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_cortex-a5_vfpv4.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_cortex-a5_vfpv4.apk) | 28.5 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_cortex-a5_vfpv4.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_cortex-a5_vfpv4.ipk) | 28.6 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_cortex-a7.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_cortex-a7.apk) | 24.1 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_cortex-a7.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_cortex-a7.ipk) | 24.1 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_cortex-a7_neon-vfpv4.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_cortex-a7_neon-vfpv4.apk) | 28.5 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_cortex-a7_neon-vfpv4.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_cortex-a7_neon-vfpv4.ipk) | 28.6 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_cortex-a7_vfpv4.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_cortex-a7_vfpv4.apk) | 28.5 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_cortex-a7_vfpv4.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_cortex-a7_vfpv4.ipk) | 28.6 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_cortex-a8_vfpv3.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_cortex-a8_vfpv3.apk) | 28.5 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_cortex-a8_vfpv3.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_cortex-a8_vfpv3.ipk) | 28.6 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_cortex-a9.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_cortex-a9.apk) | 24.1 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_cortex-a9.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_cortex-a9.ipk) | 24.1 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_cortex-a9_neon.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_cortex-a9_neon.apk) | 28.5 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_cortex-a9_neon.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_cortex-a9_neon.ipk) | 28.6 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_cortex-a9_vfpv3-d16.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_cortex-a9_vfpv3-d16.apk) | 28.5 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_cortex-a9_vfpv3-d16.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_cortex-a9_vfpv3-d16.ipk) | 28.6 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_fa526.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_fa526.apk) | 24.1 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_fa526.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_fa526.ipk) | 24.1 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_xscale.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_xscale.apk) | 24.1 MiB | `other` |
-| [sing-box_1.14.6_openwrt_arm_xscale.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_arm_xscale.ipk) | 24.1 MiB | `other` |
-| [sing-box_1.14.6_openwrt_i386_pentium-mmx.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_i386_pentium-mmx.apk) | 24.5 MiB | `other` |
-| [sing-box_1.14.6_openwrt_i386_pentium-mmx.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_i386_pentium-mmx.ipk) | 24.5 MiB | `other` |
-| [sing-box_1.14.6_openwrt_i386_pentium4.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_i386_pentium4.apk) | 29.8 MiB | `other` |
-| [sing-box_1.14.6_openwrt_i386_pentium4.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_i386_pentium4.ipk) | 29.8 MiB | `other` |
-| [sing-box_1.14.6_openwrt_loongarch64_generic.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_loongarch64_generic.apk) | 30.0 MiB | `other` |
-| [sing-box_1.14.6_openwrt_loongarch64_generic.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_loongarch64_generic.ipk) | 29.9 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mips64el_mips64r2.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mips64el_mips64r2.apk) | 22.1 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mips64el_mips64r2.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mips64el_mips64r2.ipk) | 22.1 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mips64_mips64r2.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mips64_mips64r2.apk) | 22.4 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mips64_mips64r2.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mips64_mips64r2.ipk) | 22.3 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mips64_octeonplus.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mips64_octeonplus.apk) | 22.4 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mips64_octeonplus.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mips64_octeonplus.ipk) | 22.3 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mipsel_24kc.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mipsel_24kc.apk) | 28.7 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mipsel_24kc.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mipsel_24kc.ipk) | 28.8 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mipsel_24kc_24kf.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mipsel_24kc_24kf.apk) | 22.8 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mipsel_24kc_24kf.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mipsel_24kc_24kf.ipk) | 22.8 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mipsel_74kc.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mipsel_74kc.apk) | 28.7 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mipsel_74kc.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mipsel_74kc.ipk) | 28.8 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mipsel_mips32.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mipsel_mips32.apk) | 28.7 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mipsel_mips32.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mipsel_mips32.ipk) | 28.8 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mips_24kc.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mips_24kc.apk) | 23.0 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mips_24kc.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mips_24kc.ipk) | 23.0 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mips_4kec.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mips_4kec.apk) | 23.0 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mips_4kec.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mips_4kec.ipk) | 23.0 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mips_mips32.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mips_mips32.apk) | 23.0 MiB | `other` |
-| [sing-box_1.14.6_openwrt_mips_mips32.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_mips_mips32.ipk) | 23.0 MiB | `other` |
-| [sing-box_1.14.6_openwrt_riscv64_generic.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_riscv64_generic.apk) | 29.1 MiB | `other` |
-| [sing-box_1.14.6_openwrt_riscv64_generic.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_riscv64_generic.ipk) | 29.1 MiB | `other` |
-| [sing-box_1.14.6_openwrt_x86_64.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_x86_64.apk) | 31.1 MiB | `other` |
-| [sing-box_1.14.6_openwrt_x86_64.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.6/sing-box_1.14.6_openwrt_x86_64.ipk) | 31.1 MiB | `other` |
+| [SFA-1.14.7-arm64-v8a.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-arm64-v8a.apk) | 35.3 MiB | `other` |
+| [SFA-1.14.7-armeabi-v7a.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-armeabi-v7a.apk) | 35.2 MiB | `other` |
+| [SFA-1.14.7-legacy-android-5-arm64-v8a.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-legacy-android-5-arm64-v8a.apk) | 30.0 MiB | `other` |
+| [SFA-1.14.7-legacy-android-5-armeabi-v7a.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-legacy-android-5-armeabi-v7a.apk) | 30.5 MiB | `other` |
+| [SFA-1.14.7-legacy-android-5-universal.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-legacy-android-5-universal.apk) | 102.5 MiB | `other` |
+| [SFA-1.14.7-legacy-android-5-x86.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-legacy-android-5-x86.apk) | 32.4 MiB | `other` |
+| [SFA-1.14.7-legacy-android-5-x86_64.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-legacy-android-5-x86_64.apk) | 31.6 MiB | `other` |
+| [SFA-1.14.7-universal.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-universal.apk) | 122.7 MiB | `other` |
+| [SFA-1.14.7-x86.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-x86.apk) | 38.1 MiB | `other` |
+| [SFA-1.14.7-x86_64.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-1.14.7-x86_64.apk) | 37.1 MiB | `other` |
+| [SFA-version-metadata.json](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFA-version-metadata.json) | 54 B | `other` |
+| [SFI-1.14.7-iphoneos-arm64.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFI-1.14.7-iphoneos-arm64.deb) | 28.8 MiB | `other` |
+| [SFI-1.14.7-iphoneos-arm64e.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFI-1.14.7-iphoneos-arm64e.deb) | 28.8 MiB | `other` |
+| [SFL-1.14.7-aarch64.pkg.tar.zst](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFL-1.14.7-aarch64.pkg.tar.zst) | 114.4 MiB | `other` |
+| [SFL-1.14.7-aarch64.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFL-1.14.7-aarch64.rpm) | 99.8 MiB | `other` |
+| [SFL-1.14.7-amd64.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFL-1.14.7-amd64.deb) | 107.8 MiB | `other` |
+| [SFL-1.14.7-arm64.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFL-1.14.7-arm64.deb) | 99.8 MiB | `other` |
+| [SFL-1.14.7-armv7l.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFL-1.14.7-armv7l.deb) | 104.5 MiB | `other` |
+| [SFL-1.14.7-armv7l.pkg.tar.zst](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFL-1.14.7-armv7l.pkg.tar.zst) | 117.6 MiB | `other` |
+| [SFL-1.14.7-armv7l.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFL-1.14.7-armv7l.rpm) | 104.5 MiB | `other` |
+| [SFL-1.14.7-x64.pkg.tar.zst](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFL-1.14.7-x64.pkg.tar.zst) | 116.9 MiB | `other` |
+| [SFL-1.14.7-x86_64.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFL-1.14.7-x86_64.rpm) | 107.8 MiB | `other` |
+| [SFM-1.14.7-Apple.pkg](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFM-1.14.7-Apple.pkg) | 46.3 MiB | `other` |
+| [SFM-1.14.7-Intel.pkg](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFM-1.14.7-Intel.pkg) | 54.5 MiB | `other` |
+| [SFM-1.14.7-Universal.pkg](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFM-1.14.7-Universal.pkg) | 99.4 MiB | `other` |
+| [SFM-1.14.7.dSYMs.zip](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFM-1.14.7.dSYMs.zip) | 26.9 MiB | `other` |
+| [SFW-1.14.7-arm64.exe](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFW-1.14.7-arm64.exe) | 113.1 MiB | `other` |
+| [SFW-1.14.7-x64.exe](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFW-1.14.7-x64.exe) | 110.3 MiB | `other` |
+| [SFW-1.14.7-x86.exe](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/SFW-1.14.7-x86.exe) | 94.8 MiB | `other` |
+| [sing-box-1.14.7-android-386.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-android-386.tar.gz) | 27.3 MiB | `native/unknown` |
+| [sing-box-1.14.7-android-amd64.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-android-amd64.tar.gz) | 26.4 MiB | `native/linux/x64` |
+| [sing-box-1.14.7-android-arm.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-android-arm.tar.gz) | 25.1 MiB | `native/linux/arm` |
+| [sing-box-1.14.7-android-arm64.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-android-arm64.tar.gz) | 24.6 MiB | `native/linux/arm64` |
+| [sing-box-1.14.7-darwin-amd64-legacy-macos-10.13.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-darwin-amd64-legacy-macos-10.13.tar.gz) | 25.1 MiB | `native/darwin/x64` |
+| [sing-box-1.14.7-darwin-amd64.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-darwin-amd64.tar.gz) | 30.3 MiB | `native/darwin/x64` |
+| [sing-box-1.14.7-darwin-arm64.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-darwin-arm64.tar.gz) | 28.1 MiB | `native/darwin/arm64` |
+| [sing-box-1.14.7-linux-386-glibc.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-386-glibc.tar.gz) | 30.1 MiB | `native/unknown` |
+| [sing-box-1.14.7-linux-386-musl.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-386-musl.tar.gz) | 30.1 MiB | `native/unknown` |
+| [sing-box-1.14.7-linux-386-softfloat.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-386-softfloat.tar.gz) | 24.8 MiB | `native/unknown` |
+| [sing-box-1.14.7-linux-386.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-386.tar.gz) | 24.7 MiB | `native/unknown` |
+| [sing-box-1.14.7-linux-amd64-glibc.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-amd64-glibc.tar.gz) | 31.3 MiB | `native/linux/x64` |
+| [sing-box-1.14.7-linux-amd64-musl.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-amd64-musl.tar.gz) | 31.4 MiB | `native/linux/x64/musl` |
+| [sing-box-1.14.7-linux-amd64.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-amd64.tar.gz) | 30.5 MiB | `native/linux/x64` |
+| [sing-box-1.14.7-linux-arm64-glibc.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-arm64-glibc.tar.gz) | 28.6 MiB | `native/linux/arm64` |
+| [sing-box-1.14.7-linux-arm64-musl.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-arm64-musl.tar.gz) | 28.7 MiB | `native/linux/arm64/musl` |
+| [sing-box-1.14.7-linux-arm64.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-arm64.tar.gz) | 28.1 MiB | `native/linux/arm64` |
+| [sing-box-1.14.7-linux-armv5.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-armv5.tar.gz) | 24.3 MiB | `native/linux/arm` |
+| [sing-box-1.14.7-linux-armv6.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-armv6.tar.gz) | 24.3 MiB | `native/linux/arm` |
+| [sing-box-1.14.7-linux-armv7-glibc.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-armv7-glibc.tar.gz) | 28.8 MiB | `native/linux/arm` |
+| [sing-box-1.14.7-linux-armv7-musl.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-armv7-musl.tar.gz) | 28.8 MiB | `native/linux/arm/musl` |
+| [sing-box-1.14.7-linux-armv7.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-armv7.tar.gz) | 24.3 MiB | `native/linux/arm` |
+| [sing-box-1.14.7-linux-loong64-glibc.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-loong64-glibc.tar.gz) | 30.2 MiB | `native/unknown` |
+| [sing-box-1.14.7-linux-loong64-musl.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-loong64-musl.tar.gz) | 30.3 MiB | `native/unknown` |
+| [sing-box-1.14.7-linux-loong64.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-loong64.tar.gz) | 25.1 MiB | `native/unknown` |
+| [sing-box-1.14.7-linux-mips-softfloat.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-mips-softfloat.tar.gz) | 23.6 MiB | `native/unknown` |
+| [sing-box-1.14.7-linux-mips64-softfloat.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-mips64-softfloat.tar.gz) | 23.0 MiB | `native/unknown` |
+| [sing-box-1.14.7-linux-mips64le-glibc.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-mips64le-glibc.tar.gz) | 28.0 MiB | `native/unknown` |
+| [sing-box-1.14.7-linux-mips64le-softfloat.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-mips64le-softfloat.tar.gz) | 22.4 MiB | `native/unknown` |
+| [sing-box-1.14.7-linux-mips64le.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-mips64le.tar.gz) | 22.4 MiB | `native/unknown` |
+| [sing-box-1.14.7-linux-mipsle-glibc.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-mipsle-glibc.tar.gz) | 29.1 MiB | `native/unknown` |
+| [sing-box-1.14.7-linux-mipsle-softfloat-musl.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-mipsle-softfloat-musl.tar.gz) | 29.1 MiB | `native/unknown` |
+| [sing-box-1.14.7-linux-mipsle-softfloat.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-mipsle-softfloat.tar.gz) | 23.1 MiB | `native/unknown` |
+| [sing-box-1.14.7-linux-mipsle.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-mipsle.tar.gz) | 23.1 MiB | `native/unknown` |
+| [sing-box-1.14.7-linux-ppc64le.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-ppc64le.tar.gz) | 23.8 MiB | `native/unknown` |
+| [sing-box-1.14.7-linux-riscv64-glibc.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-riscv64-glibc.tar.gz) | 29.3 MiB | `native/linux/riscv64` |
+| [sing-box-1.14.7-linux-riscv64-musl.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-riscv64-musl.tar.gz) | 29.3 MiB | `native/linux/riscv64/musl` |
+| [sing-box-1.14.7-linux-riscv64.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-riscv64.tar.gz) | 24.6 MiB | `native/linux/riscv64` |
+| [sing-box-1.14.7-linux-s390x.tar.gz](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-linux-s390x.tar.gz) | 25.7 MiB | `native/unknown` |
+| [sing-box-1.14.7-windows-386-legacy-windows-7.zip](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-windows-386-legacy-windows-7.zip) | 24.9 MiB | `native/win/x64` |
+| [sing-box-1.14.7-windows-386.zip](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-windows-386.zip) | 25.6 MiB | `native/win/x64` |
+| [sing-box-1.14.7-windows-amd64-legacy-windows-7.zip](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-windows-amd64-legacy-windows-7.zip) | 25.9 MiB | `native/win/x64` |
+| [sing-box-1.14.7-windows-amd64.zip](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-windows-amd64.zip) | 31.7 MiB | `native/win/x64` |
+| [sing-box-1.14.7-windows-arm64.zip](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box-1.14.7-windows-arm64.zip) | 28.3 MiB | `native/win/arm64` |
+| [sing-box_1.14.7_linux_aarch64.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_aarch64.apk) | 28.5 MiB | `native/linux/arm64` |
+| [sing-box_1.14.7_linux_aarch64.pkg.tar.zst](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_aarch64.pkg.tar.zst) | 27.6 MiB | `native/linux/arm64` |
+| [sing-box_1.14.7_linux_aarch64.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_aarch64.rpm) | 28.5 MiB | `native/linux/arm64` |
+| [sing-box_1.14.7_linux_amd64.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_amd64.deb) | 31.2 MiB | `native/linux/x64` |
+| [sing-box_1.14.7_linux_arm64.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_arm64.deb) | 28.5 MiB | `native/linux/arm64` |
+| [sing-box_1.14.7_linux_armel.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_armel.deb) | 24.1 MiB | `native/linux/arm` |
+| [sing-box_1.14.7_linux_armhf.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_armhf.deb) | 28.6 MiB | `native/linux/arm` |
+| [sing-box_1.14.7_linux_armv6hl.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_armv6hl.rpm) | 24.1 MiB | `native/linux/arm` |
+| [sing-box_1.14.7_linux_armv7.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_armv7.apk) | 28.6 MiB | `native/linux/arm` |
+| [sing-box_1.14.7_linux_armv7hl.pkg.tar.zst](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_armv7hl.pkg.tar.zst) | 27.8 MiB | `native/linux/arm` |
+| [sing-box_1.14.7_linux_armv7hl.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_armv7hl.rpm) | 28.6 MiB | `native/linux/arm` |
+| [sing-box_1.14.7_linux_i386.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_i386.deb) | 29.9 MiB | `native/linux/x86` |
+| [sing-box_1.14.7_linux_i386.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_i386.rpm) | 29.8 MiB | `native/linux/x86` |
+| [sing-box_1.14.7_linux_loongarch64.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_loongarch64.apk) | 30.0 MiB | `other` |
+| [sing-box_1.14.7_linux_loongarch64.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_loongarch64.deb) | 30.1 MiB | `other` |
+| [sing-box_1.14.7_linux_loongarch64.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_loongarch64.rpm) | 30.0 MiB | `other` |
+| [sing-box_1.14.7_linux_mips64el.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_mips64el.deb) | 27.7 MiB | `other` |
+| [sing-box_1.14.7_linux_mips64el.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_mips64el.rpm) | 27.6 MiB | `other` |
+| [sing-box_1.14.7_linux_mipsel.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_mipsel.deb) | 28.9 MiB | `other` |
+| [sing-box_1.14.7_linux_mipsel.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_mipsel.rpm) | 28.7 MiB | `other` |
+| [sing-box_1.14.7_linux_ppc64el.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_ppc64el.deb) | 23.7 MiB | `runtime/deb/ppc64el` |
+| [sing-box_1.14.7_linux_ppc64le.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_ppc64le.rpm) | 23.6 MiB | `other` |
+| [sing-box_1.14.7_linux_riscv64.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_riscv64.apk) | 29.2 MiB | `native/linux/riscv64` |
+| [sing-box_1.14.7_linux_riscv64.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_riscv64.deb) | 29.2 MiB | `native/linux/riscv64` |
+| [sing-box_1.14.7_linux_riscv64.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_riscv64.rpm) | 29.2 MiB | `native/linux/riscv64` |
+| [sing-box_1.14.7_linux_s390x.deb](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_s390x.deb) | 25.3 MiB | `runtime/deb/s390x` |
+| [sing-box_1.14.7_linux_s390x.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_s390x.rpm) | 25.2 MiB | `other` |
+| [sing-box_1.14.7_linux_x86.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_x86.apk) | 29.8 MiB | `other` |
+| [sing-box_1.14.7_linux_x86_64.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_x86_64.apk) | 31.1 MiB | `native/linux/x64` |
+| [sing-box_1.14.7_linux_x86_64.pkg.tar.zst](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_x86_64.pkg.tar.zst) | 30.3 MiB | `native/linux/x64` |
+| [sing-box_1.14.7_linux_x86_64.rpm](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_linux_x86_64.rpm) | 31.1 MiB | `native/linux/x64` |
+| [sing-box_1.14.7_openwrt_aarch64_cortex-a53.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_aarch64_cortex-a53.apk) | 28.5 MiB | `other` |
+| [sing-box_1.14.7_openwrt_aarch64_cortex-a53.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_aarch64_cortex-a53.ipk) | 28.4 MiB | `other` |
+| [sing-box_1.14.7_openwrt_aarch64_cortex-a72.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_aarch64_cortex-a72.apk) | 28.5 MiB | `other` |
+| [sing-box_1.14.7_openwrt_aarch64_cortex-a72.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_aarch64_cortex-a72.ipk) | 28.4 MiB | `other` |
+| [sing-box_1.14.7_openwrt_aarch64_cortex-a76.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_aarch64_cortex-a76.apk) | 28.5 MiB | `other` |
+| [sing-box_1.14.7_openwrt_aarch64_cortex-a76.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_aarch64_cortex-a76.ipk) | 28.4 MiB | `other` |
+| [sing-box_1.14.7_openwrt_aarch64_generic.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_aarch64_generic.apk) | 28.5 MiB | `other` |
+| [sing-box_1.14.7_openwrt_aarch64_generic.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_aarch64_generic.ipk) | 28.4 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_arm1176jzf-s_vfp.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_arm1176jzf-s_vfp.apk) | 24.1 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_arm1176jzf-s_vfp.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_arm1176jzf-s_vfp.ipk) | 24.1 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_arm926ej-s.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_arm926ej-s.apk) | 24.1 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_arm926ej-s.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_arm926ej-s.ipk) | 24.1 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_cortex-a15_neon-vfpv4.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a15_neon-vfpv4.apk) | 28.6 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_cortex-a15_neon-vfpv4.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a15_neon-vfpv4.ipk) | 28.6 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_cortex-a5_vfpv4.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a5_vfpv4.apk) | 28.6 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_cortex-a5_vfpv4.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a5_vfpv4.ipk) | 28.6 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_cortex-a7.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a7.apk) | 24.1 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_cortex-a7.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a7.ipk) | 24.1 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_cortex-a7_neon-vfpv4.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a7_neon-vfpv4.apk) | 28.6 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_cortex-a7_neon-vfpv4.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a7_neon-vfpv4.ipk) | 28.6 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_cortex-a7_vfpv4.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a7_vfpv4.apk) | 28.6 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_cortex-a7_vfpv4.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a7_vfpv4.ipk) | 28.6 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_cortex-a8_vfpv3.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a8_vfpv3.apk) | 28.6 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_cortex-a8_vfpv3.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a8_vfpv3.ipk) | 28.6 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_cortex-a9.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a9.apk) | 24.1 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_cortex-a9.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a9.ipk) | 24.1 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_cortex-a9_neon.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a9_neon.apk) | 28.6 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_cortex-a9_neon.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a9_neon.ipk) | 28.6 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_cortex-a9_vfpv3-d16.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a9_vfpv3-d16.apk) | 28.6 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_cortex-a9_vfpv3-d16.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_cortex-a9_vfpv3-d16.ipk) | 28.6 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_fa526.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_fa526.apk) | 24.1 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_fa526.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_fa526.ipk) | 24.1 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_xscale.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_xscale.apk) | 24.1 MiB | `other` |
+| [sing-box_1.14.7_openwrt_arm_xscale.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_arm_xscale.ipk) | 24.1 MiB | `other` |
+| [sing-box_1.14.7_openwrt_i386_pentium-mmx.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_i386_pentium-mmx.apk) | 24.5 MiB | `other` |
+| [sing-box_1.14.7_openwrt_i386_pentium-mmx.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_i386_pentium-mmx.ipk) | 24.5 MiB | `other` |
+| [sing-box_1.14.7_openwrt_i386_pentium4.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_i386_pentium4.apk) | 29.8 MiB | `other` |
+| [sing-box_1.14.7_openwrt_i386_pentium4.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_i386_pentium4.ipk) | 29.8 MiB | `other` |
+| [sing-box_1.14.7_openwrt_loongarch64_generic.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_loongarch64_generic.apk) | 30.0 MiB | `other` |
+| [sing-box_1.14.7_openwrt_loongarch64_generic.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_loongarch64_generic.ipk) | 29.9 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mips64el_mips64r2.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips64el_mips64r2.apk) | 22.1 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mips64el_mips64r2.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips64el_mips64r2.ipk) | 22.1 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mips64_mips64r2.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips64_mips64r2.apk) | 22.4 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mips64_mips64r2.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips64_mips64r2.ipk) | 22.3 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mips64_octeonplus.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips64_octeonplus.apk) | 22.4 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mips64_octeonplus.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips64_octeonplus.ipk) | 22.3 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mipsel_24kc.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mipsel_24kc.apk) | 28.7 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mipsel_24kc.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mipsel_24kc.ipk) | 28.8 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mipsel_24kc_24kf.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mipsel_24kc_24kf.apk) | 22.8 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mipsel_24kc_24kf.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mipsel_24kc_24kf.ipk) | 22.8 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mipsel_74kc.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mipsel_74kc.apk) | 28.7 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mipsel_74kc.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mipsel_74kc.ipk) | 28.8 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mipsel_mips32.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mipsel_mips32.apk) | 28.7 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mipsel_mips32.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mipsel_mips32.ipk) | 28.8 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mips_24kc.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips_24kc.apk) | 23.0 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mips_24kc.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips_24kc.ipk) | 23.0 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mips_4kec.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips_4kec.apk) | 23.0 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mips_4kec.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips_4kec.ipk) | 23.0 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mips_mips32.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips_mips32.apk) | 23.0 MiB | `other` |
+| [sing-box_1.14.7_openwrt_mips_mips32.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_mips_mips32.ipk) | 23.0 MiB | `other` |
+| [sing-box_1.14.7_openwrt_riscv64_generic.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_riscv64_generic.apk) | 29.2 MiB | `other` |
+| [sing-box_1.14.7_openwrt_riscv64_generic.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_riscv64_generic.ipk) | 29.1 MiB | `other` |
+| [sing-box_1.14.7_openwrt_x86_64.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_x86_64.apk) | 31.1 MiB | `other` |
+| [sing-box_1.14.7_openwrt_x86_64.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.7/sing-box_1.14.7_openwrt_x86_64.ipk) | 31.1 MiB | `other` |
 
 ## 改进这些数据
 
@@ -237,4 +237,4 @@ sing-box 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install)
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T09:11:18Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T17:50:34Z._
