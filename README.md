@@ -38,22 +38,22 @@ Total: **209,573** lines of code across **1331** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 40,998 · **Forks**: 5,117 · **Open issues**: 3,635 · **Contributors**: 110
+- **Stars**: 41,024 · **Forks**: 5,118 · **Open issues**: 3,638 · **Contributors**: 110
 
 ## Totals (cumulative)
 
-- **Releases**: 619 · **Merged PRs**: 211 · **Open PRs**: 32 · **Closed issues**: 3266 · **Open issues**: 369 · **Commits**: 3242
+- **Releases**: 619 · **Merged PRs**: 211 · **Open PRs**: 31 · **Closed issues**: 3276 · **Open issues**: 362 · **Commits**: 3244
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 11 | 0 | 0 | 21 | 57 | 263 |
-| last60d | 2026-10-18 | 13 | 0 | 0 | 47 | 106 | 389 |
-| 90d | 2026-09-18 | 22 | 0 | 0 | 82 | 165 | 471 |
-| last180d | 2026-06-20 | 71 | 10 | 11 | 226 | 256 | 806 |
-| 360d | 2025-12-22 | 100 | 27 | 32 | 536 | 289 | 1170 |
-| last720d | 2024-12-27 | 100 | 91 | 32 | 1415 | 344 | 1696 |
+| 30d | 2026-11-18 | 11 | 0 | 0 | 20 | 60 | 265 |
+| last60d | 2026-10-19 | 13 | 0 | 0 | 48 | 106 | 391 |
+| 90d | 2026-09-19 | 21 | 0 | 0 | 83 | 161 | 473 |
+| last180d | 2026-06-21 | 71 | 10 | 10 | 229 | 253 | 808 |
+| 360d | 2025-12-23 | 100 | 27 | 31 | 539 | 285 | 1172 |
+| last720d | 2024-12-28 | 100 | 91 | 31 | 1422 | 337 | 1698 |
 
 ## Release assets
 
@@ -228,6 +228,18 @@ Total: **209,573** lines of code across **1331** files in the top 5 languages.
 | [sing-box_1.14.9_openwrt_x86_64.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_x86_64.apk) | 31.1 MiB | `other` |
 | [sing-box_1.14.9_openwrt_x86_64.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.9/sing-box_1.14.9_openwrt_x86_64.ipk) | 31.1 MiB | `other` |
 
+## Distribution status
+
+Reported by **68** distros on [repology.org](https://repology.org/project/sing-box). **13** are ✅ on the latest upstream release, **49** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `1.14.9` | ✅ latest |
+| Homebrew | `HEAD` | 🔄 rolling |
+| Nix unstable | `1.14.8` | ⚠️ outdated |
+| Void | `1.14.0` | ⚠️ outdated |
+| Alpine edge | `1.14.8` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for sing-box lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sing-box` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -237,4 +249,4 @@ Install metadata for sing-box lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261217.yml` · 2026-12-17T07:00:12Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:54:48Z._
