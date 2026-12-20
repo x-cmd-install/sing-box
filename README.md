@@ -14,12 +14,12 @@ x install sing-box
 
 ## Code insight
 
-Total: **209,440** lines of code across **1330** files in the top 5 languages.
+Total: **210,280** lines of code across **1333** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 184,871 | 3,443 | 18,230 | 1298 |
-| Json | 19,956 | 0 | 0 | 21 |
+| Go | 185,667 | 3,433 | 18,279 | 1301 |
+| Json | 20,000 | 0 | 0 | 21 |
 | Bash | 1,289 | 41 | 250 | 1 |
 | ObjectiveC | 1,203 | 3 | 88 | 4 |
 | Protobuf | 1,120 | 3 | 193 | 6 |
@@ -32,28 +32,28 @@ Total: **209,440** lines of code across **1330** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.15.0-beta.3` (2026-12-18)
+- **Latest**: `v1.15.0-beta.4` (2026-12-18)
 - **Last commit**: 2026-12-19
 - **Assets in release**: 164
 
 ## Popularity
 
-- **Stars**: 41,056 · **Forks**: 5,124 · **Open issues**: 3,642 · **Contributors**: 110
+- **Stars**: 41,109 · **Forks**: 5,124 · **Open issues**: 3,654 · **Contributors**: 110
 
 ## Totals (cumulative)
 
-- **Releases**: 622 · **Merged PRs**: 211 · **Open PRs**: 30 · **Closed issues**: 3280 · **Open issues**: 362 · **Commits**: 3250
+- **Releases**: 623 · **Merged PRs**: 211 · **Open PRs**: 30 · **Closed issues**: 3282 · **Open issues**: 372 · **Commits**: 3257
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 14 | 0 | 0 | 21 | 60 | 271 |
-| last60d | 2026-10-20 | 16 | 0 | 0 | 51 | 106 | 397 |
-| 90d | 2026-09-20 | 24 | 0 | 0 | 86 | 159 | 479 |
-| last180d | 2026-06-22 | 73 | 10 | 9 | 233 | 253 | 814 |
-| 360d | 2025-12-24 | 100 | 27 | 30 | 543 | 285 | 1178 |
-| last720d | 2024-12-29 | 100 | 91 | 30 | 1419 | 337 | 1703 |
+| 30d | 2026-11-20 | 15 | 0 | 0 | 23 | 70 | 278 |
+| last60d | 2026-10-21 | 17 | 0 | 0 | 52 | 115 | 404 |
+| 90d | 2026-09-21 | 25 | 0 | 0 | 87 | 167 | 486 |
+| last180d | 2026-06-23 | 74 | 10 | 9 | 234 | 263 | 821 |
+| 360d | 2025-12-25 | 100 | 27 | 30 | 544 | 294 | 1185 |
+| last720d | 2024-12-30 | 100 | 91 | 30 | 1421 | 347 | 1710 |
 
 ## Release assets
 
@@ -233,4 +233,4 @@ Install metadata for sing-box lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:13:54Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:35:26Z._
