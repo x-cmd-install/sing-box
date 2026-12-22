@@ -14,11 +14,11 @@ x install sing-box
 
 ## Code insight
 
-Total: **210,801** lines of code across **1338** files in the top 5 languages.
+Total: **207,112** lines of code across **1336** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 186,184 | 3,427 | 18,321 | 1306 |
+| Go | 182,495 | 3,367 | 18,156 | 1304 |
 | Json | 20,000 | 0 | 0 | 21 |
 | Bash | 1,289 | 41 | 250 | 1 |
 | ObjectiveC | 1,203 | 3 | 88 | 4 |
@@ -38,22 +38,22 @@ Total: **210,801** lines of code across **1338** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 41,138 · **Forks**: 5,127 · **Open issues**: 3,657 · **Contributors**: 111
+- **Stars**: 41,178 · **Forks**: 5,140 · **Open issues**: 3,662 · **Contributors**: 111
 
 ## Totals (cumulative)
 
-- **Releases**: 623 · **Merged PRs**: 211 · **Open PRs**: 30 · **Closed issues**: 3282 · **Open issues**: 375 · **Commits**: 3269
+- **Releases**: 623 · **Merged PRs**: 211 · **Open PRs**: 30 · **Closed issues**: 3283 · **Open issues**: 379 · **Commits**: 3281
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 15 | 0 | 0 | 23 | 71 | 201 |
-| last60d | 2026-10-22 | 17 | 0 | 0 | 51 | 118 | 376 |
-| 90d | 2026-09-22 | 25 | 0 | 0 | 83 | 168 | 466 |
-| last180d | 2026-06-24 | 73 | 10 | 9 | 233 | 266 | 824 |
-| 360d | 2025-12-26 | 100 | 27 | 30 | 540 | 297 | 1175 |
-| last720d | 2024-12-31 | 100 | 91 | 30 | 1416 | 350 | 1722 |
+| 30d | 2026-11-22 | 15 | 0 | 0 | 24 | 73 | 213 |
+| last60d | 2026-10-23 | 17 | 0 | 0 | 49 | 120 | 388 |
+| 90d | 2026-09-23 | 24 | 0 | 0 | 80 | 170 | 478 |
+| last180d | 2026-06-25 | 73 | 10 | 8 | 234 | 270 | 836 |
+| 360d | 2025-12-27 | 100 | 27 | 30 | 541 | 301 | 1187 |
+| last720d | 2025-01-01 | 100 | 91 | 30 | 1417 | 354 | 1734 |
 
 ## Release assets
 
@@ -224,18 +224,6 @@ Total: **210,801** lines of code across **1338** files in the top 5 languages.
 | [sing-box_1.14.10_openwrt_x86_64.apk](https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box_1.14.10_openwrt_x86_64.apk) | 29.5 MiB | `other` |
 | [sing-box_1.14.10_openwrt_x86_64.ipk](https://github.com/SagerNet/sing-box/releases/download/v1.14.10/sing-box_1.14.10_openwrt_x86_64.ipk) | 29.5 MiB | `other` |
 
-## Distribution status
-
-Reported by **68** distros on [repology.org](https://repology.org/project/sing-box). **9** are ✅ on the latest upstream release, **53** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.14.10` | ✅ latest |
-| Homebrew | `1.14.10` | ✅ latest |
-| Nix unstable | `1.14.8` | ⚠️ outdated |
-| Void | `1.14.0` | ⚠️ outdated |
-| Alpine edge | `1.14.8` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for sing-box lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `sing-box` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -245,4 +233,4 @@ Install metadata for sing-box lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:16:20Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T07:01:12Z._
