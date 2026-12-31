@@ -1,42 +1,3 @@
-- repo: alpine_3_23
-  subrepo: community
-  srcname: sing-box
-  binname: sing-box
-  visiblename: sing-box
-  version: 1.12.12
-  origversion: 1.12.12-r6
-  status: outdated
-  summary: The universal proxy platform
-  maintainers:
-    - i@lin.moe
-  licenses:
-    - GPL-3.0-or-later with name use or association addition
-- repo: alpine_3_23
-  subrepo: community
-  srcname: sing-box
-  binname: sing-box-bash-completion
-  visiblename: sing-box-bash-completion
-  version: 1.12.12
-  origversion: 1.12.12-r6
-  status: outdated
-  summary: Bash completions for sing-box
-  maintainers:
-    - i@lin.moe
-  licenses:
-    - GPL-3.0-or-later with name use or association addition
-- repo: alpine_3_23
-  subrepo: community
-  srcname: sing-box
-  binname: sing-box-fish-completion
-  visiblename: sing-box-fish-completion
-  version: 1.12.12
-  origversion: 1.12.12-r6
-  status: outdated
-  summary: Fish completions for sing-box
-  maintainers:
-    - i@lin.moe
-  licenses:
-    - GPL-3.0-or-later with name use or association addition
 - repo: freebsd
   srcname: net/sing-box
   binname: sing-box
@@ -49,130 +10,162 @@
     - yuri@freebsd.org
   categories:
     - net
-- repo: alpine_3_23
-  subrepo: community
-  srcname: sing-box
-  binname: sing-box-openrc
-  visiblename: sing-box-openrc
-  version: 1.12.12
-  origversion: 1.12.12-r6
-  status: outdated
-  summary: The universal proxy platform (OpenRC init scripts)
-  maintainers:
-    - i@lin.moe
-  licenses:
-    - GPL-3.0-or-later with name use or association addition
-- repo: alpine_3_23
-  subrepo: community
-  srcname: sing-box
-  binname: sing-box-zsh-completion
-  visiblename: sing-box-zsh-completion
-  version: 1.12.12
-  origversion: 1.12.12-r6
-  status: outdated
-  summary: Zsh completions for sing-box
-  maintainers:
-    - i@lin.moe
-  licenses:
-    - GPL-3.0-or-later with name use or association addition
-- repo: alpine_3_24
-  subrepo: community
-  srcname: sing-box
-  binname: sing-box
-  visiblename: sing-box
-  version: 1.13.11
-  origversion: 1.13.11-r3
-  status: outdated
-  summary: The universal proxy platform
-  maintainers:
-    - i@lin.moe
-  licenses:
-    - GPL-3.0-or-later with name use or association addition
-- repo: alpine_3_24
-  subrepo: community
-  srcname: sing-box
-  binname: sing-box-bash-completion
-  visiblename: sing-box-bash-completion
-  version: 1.13.11
-  origversion: 1.13.11-r3
-  status: outdated
-  summary: Bash completions for sing-box
-  maintainers:
-    - i@lin.moe
-  licenses:
-    - GPL-3.0-or-later with name use or association addition
-- repo: alpine_3_24
-  subrepo: community
-  srcname: sing-box
-  binname: sing-box-fish-completion
-  visiblename: sing-box-fish-completion
-  version: 1.13.11
-  origversion: 1.13.11-r3
-  status: outdated
-  summary: Fish completions for sing-box
-  maintainers:
-    - i@lin.moe
-  licenses:
-    - GPL-3.0-or-later with name use or association addition
-- repo: alpine_3_24
-  subrepo: community
-  srcname: sing-box
-  binname: sing-box-openrc
-  visiblename: sing-box-openrc
-  version: 1.13.11
-  origversion: 1.13.11-r3
-  status: outdated
-  summary: The universal proxy platform (OpenRC init scripts)
-  maintainers:
-    - i@lin.moe
-  licenses:
-    - GPL-3.0-or-later with name use or association addition
-- repo: alpine_3_24
-  subrepo: community
-  srcname: sing-box
-  binname: sing-box-systemd
-  visiblename: sing-box-systemd
-  version: 1.13.11
-  origversion: 1.13.11-r3
-  status: outdated
-  summary: The universal proxy platform (systemd files)
-  maintainers:
-    - i@lin.moe
-  licenses:
-    - GPL-3.0-or-later with name use or association addition
-- repo: alpine_3_24
-  subrepo: community
-  srcname: sing-box
-  binname: sing-box-zsh-completion
-  visiblename: sing-box-zsh-completion
-  version: 1.13.11
-  origversion: 1.13.11-r3
-  status: outdated
-  summary: Zsh completions for sing-box
-  maintainers:
-    - i@lin.moe
-  licenses:
-    - GPL-3.0-or-later with name use or association addition
-- repo: alpine_3_25
-  subrepo: community
-  srcname: sing-box
-  binname: sing-box
-  visiblename: sing-box
-  version: 1.13.21
-  origversion: 1.13.21-r1
-  status: outdated
-  summary: The universal proxy platform
-  maintainers:
-    - i@lin.moe
-  licenses:
-    - GPL-3.0-or-later with name use or association addition
 - repo: homebrew
   srcname: sing-box
+  visiblename: sing-box
+  version: 1.14.12
+  origversion: null
+  status: newest
+  summary: Universal proxy platform
+- repo: homebrew
+  srcname: sing-box
+  visiblename: sing-box
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Universal proxy platform
+- repo: homebrew_casks
+  srcname: sfm
+  visiblename: SFM
+  version: 1.14.12
+  origversion: null
+  status: newest
+  summary: Standalone client for sing-box, the universal proxy platform
+- repo: nix_stable_25_05
+  srcname: sing-box
+  visiblename: sing-box
+  version: 1.11.15
+  origversion: null
+  status: outdated
+  summary: Universal proxy platform
+  maintainers:
+    - nickcao@nichi.co
+    - prc.zhao@outlook.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_25_11
+  srcname: sing-box
+  visiblename: sing-box
+  version: 1.12.25
+  origversion: null
+  status: outdated
+  summary: Universal proxy platform
+  maintainers:
+    - nickcao@nichi.co
+    - prc.zhao@outlook.com
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_26_05
+  srcname: sing-box
+  visiblename: sing-box
+  version: 1.13.19
+  origversion: null
+  status: outdated
+  summary: Universal proxy platform
+  maintainers:
+    - nickcao@nichi.co
+    - prc.zhao@outlook.com
+    - i@qaq.li
+  licenses:
+    - GPL-3.0-or-later
+- repo: macports
+  srcname: net/sing-box
+  binname: sing-box
   visiblename: sing-box
   version: 1.14.10
   origversion: null
   status: outdated
+  summary: The universal proxy platform
+  maintainers:
+    - i0ntempest@macports
+    - i0ntempest@github
+  licenses:
+    - GPL-3+
+  categories:
+    - net
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: sing-box
+  binname: sing-box
+  visiblename: sing-box
+  version: 1.14.9
+  origversion: 1.14.9-1
+  status: outdated
+  summary: The universal proxy platform
+  licenses:
+    - GPL-3.0-or-later
+    - LicenseRef-sing-box-exception
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: sing-box
+  binname: sing-box
+  visiblename: sing-box
+  version: 1.14.10
+  origversion: 1.14.10-1
+  status: outdated
+  summary: The universal proxy platform
+  licenses:
+    - GPL-3.0-or-later
+    - LicenseRef-sing-box-exception
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: sing-box
+  binname: sing-box
+  visiblename: sing-box
+  version: 1.14.12
+  origversion: 1.14.12-1
+  status: newest
+  summary: The universal proxy platform
+  licenses:
+    - GPL-3.0-or-later
+    - LicenseRef-sing-box-exception
+- repo: fdroid
+  srcname: io.nekohasekai.sfa
+  binname: io.nekohasekai.sfa
+  visiblename: sing-box
+  version: 1.14.10
+  origversion: null
+  status: legacy
+  summary: The universal proxy platform
+  licenses:
+    - GPL-3.0-or-later
+  categories:
+    - DNS & Hosts
+- repo: nix_stable_24_05
+  srcname: sing-box
+  visiblename: sing-box
+  version: 1.8.14
+  origversion: null
+  status: outdated
+  summary: The universal proxy platform
+  maintainers:
+    - nickcao@nichi.co
+  licenses:
+    - GPL-3.0-or-later
+- repo: nix_stable_24_11
+  srcname: sing-box
+  visiblename: sing-box
+  version: 1.10.1
+  origversion: null
+  status: outdated
   summary: Universal proxy platform
+  maintainers:
+    - nickcao@nichi.co
+  licenses:
+    - GPL-3.0-or-later
+- repo: alpine_3_23
+  subrepo: community
+  srcname: sing-box
+  binname: sing-box
+  visiblename: sing-box
+  version: 1.12.12
+  origversion: 1.12.12-r6
+  status: outdated
+  summary: The universal proxy platform
+  maintainers:
+    - i@lin.moe
+  licenses:
+    - GPL-3.0-or-later with name use or association addition
 - repo: alpine_3_25
   subrepo: community
   srcname: sing-box
@@ -182,6 +175,162 @@
   origversion: 1.13.21-r1
   status: outdated
   summary: Bash completions for sing-box
+  maintainers:
+    - i@lin.moe
+  licenses:
+    - GPL-3.0-or-later with name use or association addition
+- repo: alpine_edge
+  subrepo: community
+  srcname: sing-box
+  binname: sing-box-fish-completion
+  visiblename: sing-box-fish-completion
+  version: 1.14.8
+  origversion: 1.14.8-r0
+  status: outdated
+  summary: Fish completions for sing-box
+  maintainers:
+    - i@lin.moe
+  licenses:
+    - GPL-3.0-or-later WITH AdditionRef-sing-box-derivative
+- repo: alpine_3_23
+  subrepo: community
+  srcname: sing-box
+  binname: sing-box-bash-completion
+  visiblename: sing-box-bash-completion
+  version: 1.12.12
+  origversion: 1.12.12-r6
+  status: outdated
+  summary: Bash completions for sing-box
+  maintainers:
+    - i@lin.moe
+  licenses:
+    - GPL-3.0-or-later with name use or association addition
+- repo: alpine_3_23
+  subrepo: community
+  srcname: sing-box
+  binname: sing-box-fish-completion
+  visiblename: sing-box-fish-completion
+  version: 1.12.12
+  origversion: 1.12.12-r6
+  status: outdated
+  summary: Fish completions for sing-box
+  maintainers:
+    - i@lin.moe
+  licenses:
+    - GPL-3.0-or-later with name use or association addition
+- repo: alpine_3_23
+  subrepo: community
+  srcname: sing-box
+  binname: sing-box-openrc
+  visiblename: sing-box-openrc
+  version: 1.12.12
+  origversion: 1.12.12-r6
+  status: outdated
+  summary: The universal proxy platform (OpenRC init scripts)
+  maintainers:
+    - i@lin.moe
+  licenses:
+    - GPL-3.0-or-later with name use or association addition
+- repo: alpine_3_23
+  subrepo: community
+  srcname: sing-box
+  binname: sing-box-zsh-completion
+  visiblename: sing-box-zsh-completion
+  version: 1.12.12
+  origversion: 1.12.12-r6
+  status: outdated
+  summary: Zsh completions for sing-box
+  maintainers:
+    - i@lin.moe
+  licenses:
+    - GPL-3.0-or-later with name use or association addition
+- repo: alpine_3_24
+  subrepo: community
+  srcname: sing-box
+  binname: sing-box
+  visiblename: sing-box
+  version: 1.13.11
+  origversion: 1.13.11-r3
+  status: outdated
+  summary: The universal proxy platform
+  maintainers:
+    - i@lin.moe
+  licenses:
+    - GPL-3.0-or-later with name use or association addition
+- repo: alpine_3_24
+  subrepo: community
+  srcname: sing-box
+  binname: sing-box-bash-completion
+  visiblename: sing-box-bash-completion
+  version: 1.13.11
+  origversion: 1.13.11-r3
+  status: outdated
+  summary: Bash completions for sing-box
+  maintainers:
+    - i@lin.moe
+  licenses:
+    - GPL-3.0-or-later with name use or association addition
+- repo: alpine_3_24
+  subrepo: community
+  srcname: sing-box
+  binname: sing-box-fish-completion
+  visiblename: sing-box-fish-completion
+  version: 1.13.11
+  origversion: 1.13.11-r3
+  status: outdated
+  summary: Fish completions for sing-box
+  maintainers:
+    - i@lin.moe
+  licenses:
+    - GPL-3.0-or-later with name use or association addition
+- repo: alpine_3_24
+  subrepo: community
+  srcname: sing-box
+  binname: sing-box-openrc
+  visiblename: sing-box-openrc
+  version: 1.13.11
+  origversion: 1.13.11-r3
+  status: outdated
+  summary: The universal proxy platform (OpenRC init scripts)
+  maintainers:
+    - i@lin.moe
+  licenses:
+    - GPL-3.0-or-later with name use or association addition
+- repo: alpine_3_24
+  subrepo: community
+  srcname: sing-box
+  binname: sing-box-systemd
+  visiblename: sing-box-systemd
+  version: 1.13.11
+  origversion: 1.13.11-r3
+  status: outdated
+  summary: The universal proxy platform (systemd files)
+  maintainers:
+    - i@lin.moe
+  licenses:
+    - GPL-3.0-or-later with name use or association addition
+- repo: alpine_3_24
+  subrepo: community
+  srcname: sing-box
+  binname: sing-box-zsh-completion
+  visiblename: sing-box-zsh-completion
+  version: 1.13.11
+  origversion: 1.13.11-r3
+  status: outdated
+  summary: Zsh completions for sing-box
+  maintainers:
+    - i@lin.moe
+  licenses:
+    - GPL-3.0-or-later with name use or association addition
+- repo: alpine_3_25
+  subrepo: community
+  srcname: sing-box
+  binname: sing-box
+  visiblename: sing-box
+  version: 1.13.21
+  origversion: 1.13.21-r1
+  status: outdated
+  summary: The universal proxy platform
   maintainers:
     - i@lin.moe
   licenses:
@@ -264,19 +413,18 @@
     - i@lin.moe
   licenses:
     - GPL-3.0-or-later WITH AdditionRef-sing-box-derivative
-- repo: alpine_edge
-  subrepo: community
-  srcname: sing-box
-  binname: sing-box-fish-completion
-  visiblename: sing-box-fish-completion
-  version: 1.14.8
-  origversion: 1.14.8-r0
+- repo: fdroid
+  srcname: io.nekohasekai.sfa
+  binname: io.nekohasekai.sfa
+  visiblename: sing-box
+  version: 1.14.11
+  origversion: null
   status: outdated
-  summary: Fish completions for sing-box
-  maintainers:
-    - i@lin.moe
+  summary: The universal proxy platform
   licenses:
-    - GPL-3.0-or-later WITH AdditionRef-sing-box-derivative
+    - GPL-3.0-or-later
+  categories:
+    - DNS & Hosts
 - repo: alpine_edge
   subrepo: community
   srcname: sing-box
@@ -352,7 +500,7 @@
   srcname: app-proxy/sing-box
   binname: sing-box
   visiblename: sing-box
-  version: 1.14.9
+  version: 1.14.11
   origversion: null
   status: outdated
   summary: A universal proxy platform
@@ -365,8 +513,8 @@
   srcname: sing-box
   binname: sing-box
   visiblename: sing-box
-  version: 1.14.11
-  origversion: 1.14.11-1
+  version: 1.14.12
+  origversion: 1.14.12-1
   status: newest
   summary: The universal proxy platform
   licenses:
@@ -401,8 +549,8 @@
   srcname: sing-box-bin
   binname: sing-box-bin
   visiblename: sing-box-bin
-  version: 1.14.11
-  origversion: 1.14.11-1
+  version: 1.14.12
+  origversion: 1.14.12-1
   status: newest
   summary: The universal proxy platform (binary version)
   maintainers:
@@ -433,18 +581,6 @@
   srcname: io.nekohasekai.sfa
   binname: io.nekohasekai.sfa
   visiblename: sing-box
-  version: 1.14.10
-  origversion: null
-  status: outdated
-  summary: The universal proxy platform
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - DNS & Hosts
-- repo: fdroid
-  srcname: io.nekohasekai.sfa
-  binname: io.nekohasekai.sfa
-  visiblename: sing-box
   version: 1.14.9
   origversion: null
   status: legacy
@@ -453,148 +589,12 @@
     - GPL-3.0-or-later
   categories:
     - DNS & Hosts
-- repo: fdroid
-  srcname: io.nekohasekai.sfa
-  binname: io.nekohasekai.sfa
-  visiblename: sing-box
-  version: 1.14.8
-  origversion: null
-  status: legacy
-  summary: The universal proxy platform
-  licenses:
-    - GPL-3.0-or-later
-  categories:
-    - DNS & Hosts
-- repo: homebrew
-  srcname: sing-box
-  visiblename: sing-box
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Universal proxy platform
-- repo: homebrew_casks
-  srcname: sfm
-  visiblename: SFM
-  version: 1.14.11
-  origversion: null
-  status: newest
-  summary: Standalone client for sing-box, the universal proxy platform
-- repo: macports
-  srcname: net/sing-box
-  binname: sing-box
-  visiblename: sing-box
-  version: 1.14.10
-  origversion: null
-  status: outdated
-  summary: The universal proxy platform
-  maintainers:
-    - i0ntempest@macports
-    - i0ntempest@github
-  licenses:
-    - GPL-3+
-  categories:
-    - net
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: sing-box
-  binname: sing-box
-  visiblename: sing-box
-  version: 1.14.9
-  origversion: 1.14.9-1
-  status: outdated
-  summary: The universal proxy platform
-  licenses:
-    - GPL-3.0-or-later
-    - LicenseRef-sing-box-exception
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: sing-box
-  binname: sing-box
-  visiblename: sing-box
-  version: 1.14.10
-  origversion: 1.14.10-1
-  status: outdated
-  summary: The universal proxy platform
-  licenses:
-    - GPL-3.0-or-later
-    - LicenseRef-sing-box-exception
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: sing-box
-  binname: sing-box
-  visiblename: sing-box
-  version: 1.14.11
-  origversion: 1.14.11-1
-  status: newest
-  summary: The universal proxy platform
-  licenses:
-    - GPL-3.0-or-later
-    - LicenseRef-sing-box-exception
-- repo: nix_stable_24_05
-  srcname: sing-box
-  visiblename: sing-box
-  version: 1.8.14
-  origversion: null
-  status: outdated
-  summary: The universal proxy platform
-  maintainers:
-    - nickcao@nichi.co
-  licenses:
-    - GPL-3.0-or-later
-- repo: nix_stable_24_11
-  srcname: sing-box
-  visiblename: sing-box
-  version: 1.10.1
-  origversion: null
-  status: outdated
-  summary: Universal proxy platform
-  maintainers:
-    - nickcao@nichi.co
-  licenses:
-    - GPL-3.0-or-later
-- repo: nix_stable_25_05
-  srcname: sing-box
-  visiblename: sing-box
-  version: 1.11.15
-  origversion: null
-  status: outdated
-  summary: Universal proxy platform
-  maintainers:
-    - nickcao@nichi.co
-    - prc.zhao@outlook.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: nix_stable_25_11
-  srcname: sing-box
-  visiblename: sing-box
-  version: 1.12.25
-  origversion: null
-  status: outdated
-  summary: Universal proxy platform
-  maintainers:
-    - nickcao@nichi.co
-    - prc.zhao@outlook.com
-  licenses:
-    - GPL-3.0-or-later
-- repo: nix_stable_26_05
-  srcname: sing-box
-  visiblename: sing-box
-  version: 1.13.19
-  origversion: null
-  status: outdated
-  summary: Universal proxy platform
-  maintainers:
-    - nickcao@nichi.co
-    - prc.zhao@outlook.com
-    - i@qaq.li
-  licenses:
-    - GPL-3.0-or-later
 - repo: nix_stable_26_11
   srcname: sing-box
   visiblename: sing-box
-  version: 1.14.7
+  version: 1.14.12
   origversion: null
-  status: outdated
+  status: newest
   summary: Universal proxy platform
   maintainers:
     - nickcao@nichi.co
@@ -605,9 +605,9 @@
 - repo: nix_unstable
   srcname: sing-box
   visiblename: sing-box
-  version: 1.14.8
+  version: 1.14.12
   origversion: null
-  status: outdated
+  status: newest
   summary: Universal proxy platform
   maintainers:
     - nickcao@nichi.co
@@ -655,7 +655,7 @@
   subrepo: main
   binname: sing-box
   visiblename: sing-box
-  version: 1.14.11
+  version: 1.14.12
   origversion: null
   status: newest
   licenses:
@@ -664,9 +664,9 @@
   srcname: bin/sing/box
   binname: bin/sing/box
   visiblename: bin/sing/box
-  version: 1.14.9
+  version: 1.14.12
   origversion: null
-  status: outdated
+  status: newest
   maintainers:
     - anton@samokhvalov.xyz
   categories:
@@ -675,7 +675,7 @@
   srcname: bin/sing/box
   binname: bin/sing/box
   visiblename: bin/sing/box
-  version: 1.14.11
+  version: 1.14.12
   origversion: null
   status: newest
   maintainers:
@@ -686,7 +686,7 @@
   srcname: sing-box
   binname: sing-box
   visiblename: sing-box
-  version: 1.14.11
+  version: 1.14.12
   origversion: null
   status: newest
   summary: The universal proxy platform
@@ -861,8 +861,8 @@
   srcname: sing-box-bin
   binname: sing-box-bin
   visiblename: sing-box-bin
-  version: 1.14.10
-  origversion: 1.14.10-1
+  version: 1.14.11
+  origversion: 1.14.11-1
   status: outdated
   summary: The universal proxy platform (binary version)
   maintainers:
