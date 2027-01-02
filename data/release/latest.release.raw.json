@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 37732348,
       "digest": "sha256:5638faa07695ecb44117828ebf4000fe030d8f555f65327376b503a670fdae12",
-      "download_count": 2919,
+      "download_count": 5551,
       "created_at": "2026-12-31T10:07:21Z",
       "updated_at": "2026-12-31T10:07:24Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFA-1.14.13-arm64-v8a.apk"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 37625066,
       "digest": "sha256:795f24de122a3d5c8876ded53e0a78f2c5ff7085f604214f1d4ea8b1a88d503e",
-      "download_count": 194,
+      "download_count": 343,
       "created_at": "2026-12-31T10:07:24Z",
       "updated_at": "2026-12-31T10:07:59Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFA-1.14.13-armeabi-v7a.apk"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 32235070,
       "digest": "sha256:fdfeee9d3202e8ab047f8d965cc6450c898e9b021bc9e7288999b2ab36d64733",
-      "download_count": 178,
+      "download_count": 339,
       "created_at": "2026-12-31T10:07:21Z",
       "updated_at": "2026-12-31T10:07:33Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFA-1.14.13-legacy-android-5-arm64-v8a.apk"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 32803165,
       "digest": "sha256:0462f6354bcb39a54cdc8ee9da58cb0821277c548ca160e365b7f52bfa44b0a5",
-      "download_count": 55,
+      "download_count": 86,
       "created_at": "2026-12-31T10:07:38Z",
       "updated_at": "2026-12-31T10:07:54Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFA-1.14.13-legacy-android-5-armeabi-v7a.apk"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 109536263,
       "digest": "sha256:f3482134117fccb86c25ceadcf0540ca47964cdda27d9018133b9523972dc287",
-      "download_count": 73,
+      "download_count": 138,
       "created_at": "2026-12-31T10:07:21Z",
       "updated_at": "2026-12-31T10:07:37Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFA-1.14.13-legacy-android-5-universal.apk"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 34781876,
       "digest": "sha256:ac4b133ce01a06683028e54bab5a35d0171e31212fb18ed7a1ddca0ce4f2507d",
-      "download_count": 48,
+      "download_count": 76,
       "created_at": "2026-12-31T10:07:36Z",
       "updated_at": "2026-12-31T10:07:42Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFA-1.14.13-legacy-android-5-x86.apk"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 34080581,
       "digest": "sha256:e9877acf1b0dda49b5f73a4d56bfba70e5ecffc5f87885a35b501bcfcbdc6d15",
-      "download_count": 53,
+      "download_count": 79,
       "created_at": "2026-12-31T10:07:21Z",
       "updated_at": "2026-12-31T10:07:36Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFA-1.14.13-legacy-android-5-x86_64.apk"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 130581753,
       "digest": "sha256:192eab7b6378b6c7ae1872c732772f731f439393e9a86a50b71caf2accb66d37",
-      "download_count": 211,
+      "download_count": 424,
       "created_at": "2026-12-31T10:07:41Z",
       "updated_at": "2026-12-31T10:07:46Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFA-1.14.13-universal.apk"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 40736934,
       "digest": "sha256:0c90eba70d9a5aeda02c4e8115befda61521be30d2d2fb4736fb904e77a1a407",
-      "download_count": 59,
+      "download_count": 86,
       "created_at": "2026-12-31T10:07:43Z",
       "updated_at": "2026-12-31T10:07:55Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFA-1.14.13-x86.apk"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 39754623,
       "digest": "sha256:f559ca3ca3cce11d9cc9b2a76abcf3bdf151ce162cb418bb86633d8cc08d12cc",
-      "download_count": 98,
+      "download_count": 160,
       "created_at": "2026-12-31T10:07:44Z",
       "updated_at": "2026-12-31T10:08:02Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFA-1.14.13-x86_64.apk"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 55,
       "digest": "sha256:b7e5e7d77495118303f7a3c70f1eb1230e026fb5e7e8997ca1f3d3353944d67d",
-      "download_count": 6623,
+      "download_count": 14099,
       "created_at": "2026-12-31T10:07:47Z",
       "updated_at": "2026-12-31T10:07:47Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFA-version-metadata.json"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 30555056,
       "digest": "sha256:4edcb6d1cf55074d5b9ea4afa751fb88e7ee8623cb3ca8a0069811cbf56ff554",
-      "download_count": 58,
+      "download_count": 84,
       "created_at": "2026-12-31T10:07:48Z",
       "updated_at": "2026-12-31T10:07:50Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFI-1.14.13-iphoneos-arm64.deb"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 30537548,
       "digest": "sha256:5738f0861fbd375ab649f812a21a59a903db783575e8eb8609d36842dc18b538",
-      "download_count": 44,
+      "download_count": 63,
       "created_at": "2026-12-31T10:07:51Z",
       "updated_at": "2026-12-31T10:07:57Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFI-1.14.13-iphoneos-arm64e.deb"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 126464191,
       "digest": "sha256:abbfc7b4f74f0c1a0a24f6f6d6a65a6e98fb4a302d0e3c19e1c3889f538e8b9a",
-      "download_count": 42,
+      "download_count": 59,
       "created_at": "2026-12-31T10:07:54Z",
       "updated_at": "2026-12-31T10:07:59Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFL-1.14.13-aarch64.pkg.tar.zst"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 110953437,
       "digest": "sha256:7116d685afcea9ec15c91008d510224e6fa110ddcfc67937213a1a5440cd72d7",
-      "download_count": 44,
+      "download_count": 60,
       "created_at": "2026-12-31T10:07:55Z",
       "updated_at": "2026-12-31T10:08:00Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFL-1.14.13-aarch64.rpm"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 119281762,
       "digest": "sha256:a05008adafcd8554ae2a3656ba492cf70faabed9dc0075389c10ef9866440077",
-      "download_count": 92,
+      "download_count": 175,
       "created_at": "2026-12-31T10:07:58Z",
       "updated_at": "2026-12-31T10:08:11Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFL-1.14.13-amd64.deb"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 110927146,
       "digest": "sha256:dabea5900a15d7f6d2c95a55debd5c89817f4a7df55eeffd27fa7a7d5683ba69",
-      "download_count": 53,
+      "download_count": 90,
       "created_at": "2026-12-31T10:08:00Z",
       "updated_at": "2026-12-31T10:08:33Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFL-1.14.13-arm64.deb"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 129040400,
       "digest": "sha256:8dbc93ef627aa0bdf7f961362fe1b4899bc5d467a6568cf4471f715a538bff67",
-      "download_count": 62,
+      "download_count": 101,
       "created_at": "2026-12-31T10:08:01Z",
       "updated_at": "2026-12-31T10:09:39Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFL-1.14.13-x64.pkg.tar.zst"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 119278445,
       "digest": "sha256:35d3d8a8167cb6532642ecb71e16f8b58005a72a09c1d5c30371ae03e41be894",
-      "download_count": 69,
+      "download_count": 107,
       "created_at": "2026-12-31T10:08:01Z",
       "updated_at": "2026-12-31T10:09:01Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFL-1.14.13-x86_64.rpm"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 48783200,
       "digest": "sha256:8b2894d028738ff89b10fc55b3fdf72a58d57f5158a64020fd4bb5b26d435da7",
-      "download_count": 413,
+      "download_count": 761,
       "created_at": "2026-12-31T10:08:06Z",
       "updated_at": "2026-12-31T10:08:48Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFM-1.14.13-Apple.pkg"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 57463819,
       "digest": "sha256:cfce4300677d24580216c1f08ef54edb65e0e6a20f0f4aa4fe5805ad3f746dd3",
-      "download_count": 81,
+      "download_count": 143,
       "created_at": "2026-12-31T10:08:19Z",
       "updated_at": "2026-12-31T10:09:04Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFM-1.14.13-Intel.pkg"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 104575667,
       "digest": "sha256:7f42fdab765157ec2196b534a1a075295027df5a7b9981c4c91106266f3ce316",
-      "download_count": 389,
+      "download_count": 763,
       "created_at": "2026-12-31T10:08:34Z",
       "updated_at": "2026-12-31T10:09:41Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFM-1.14.13-Universal.pkg"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 30340723,
       "digest": "sha256:a39c016700e5aabe41535cc4ad8685552cc0db8a5f4bf2e6bcd805d6ecfd3dd5",
-      "download_count": 39,
+      "download_count": 55,
       "created_at": "2026-12-31T10:08:51Z",
       "updated_at": "2026-12-31T10:09:17Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFM-1.14.13.dSYMs.zip"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 124433048,
       "digest": "sha256:85426efb8ee7c0c3b9a9b95d334202a46bd303777918ef57939ea9bad4729ecc",
-      "download_count": 66,
+      "download_count": 104,
       "created_at": "2026-12-31T10:09:05Z",
       "updated_at": "2026-12-31T10:10:40Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFW-1.14.13-arm64.exe"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 132426160,
       "digest": "sha256:226fc821a47fd7ff17aa1992af9420117110d1d672f0a6038e9617ce15106a6e",
-      "download_count": 981,
+      "download_count": 1781,
       "created_at": "2026-12-31T10:09:06Z",
       "updated_at": "2026-12-31T10:10:29Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/SFW-1.14.13-x64.exe"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 26679143,
       "digest": "sha256:8d1de8ba9167e3b2c1ae18f402104fa2b30aa2182af1a7158b6e72da48577e80",
-      "download_count": 39,
+      "download_count": 77,
       "created_at": "2026-12-31T10:09:17Z",
       "updated_at": "2026-12-31T10:09:54Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-android-386.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 25898336,
       "digest": "sha256:45d1ecf8d74f17496012ff43c796474e0b4c78701cd202d8dcf8a533d6c61b97",
-      "download_count": 59,
+      "download_count": 173,
       "created_at": "2026-12-31T10:09:43Z",
       "updated_at": "2026-12-31T10:10:07Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-android-amd64.tar.gz"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 24617603,
       "digest": "sha256:f2c21ae020a70f1dbbff107c103e1df62980dea3cc244121b8555fd3c2a36a7d",
-      "download_count": 60,
+      "download_count": 154,
       "created_at": "2026-12-31T10:09:46Z",
       "updated_at": "2026-12-31T10:10:11Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-android-arm.tar.gz"
@@ -1075,7 +1075,7 @@
       "state": "uploaded",
       "size": 24024643,
       "digest": "sha256:32852688bbb4ca8cd093b3c3137591e9f9266f112de5eeb6c9c4386846a25e19",
-      "download_count": 222,
+      "download_count": 573,
       "created_at": "2026-12-31T10:09:56Z",
       "updated_at": "2026-12-31T10:10:29Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-android-arm64.tar.gz"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 24569615,
       "digest": "sha256:0fcd91156f2bff48d8272f057c6b8b8495e2823e24e412e4cda402634f262fb8",
-      "download_count": 55,
+      "download_count": 86,
       "created_at": "2026-12-31T10:10:09Z",
       "updated_at": "2026-12-31T10:10:26Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-darwin-amd64-legacy-macos-10.13.tar.gz"
@@ -1147,7 +1147,7 @@
       "state": "uploaded",
       "size": 30088084,
       "digest": "sha256:602f597092772871f6d86b7ab8ee182addc978467ab2373cfc779f6526acfd46",
-      "download_count": 467,
+      "download_count": 967,
       "created_at": "2026-12-31T10:10:15Z",
       "updated_at": "2026-12-31T10:10:25Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-darwin-amd64.tar.gz"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 27794814,
       "digest": "sha256:78918bc5ca590f6a49b0b225aea9c29d11d2239e547549fff0aa4b2d266ef50c",
-      "download_count": 1792,
+      "download_count": 3820,
       "created_at": "2026-12-31T10:10:26Z",
       "updated_at": "2026-12-31T10:10:27Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-darwin-arm64.tar.gz"
@@ -1219,7 +1219,7 @@
       "state": "uploaded",
       "size": 29955556,
       "digest": "sha256:0657ed3ce3159fb3f4e9d04f3572d7ce09a4d7e78eb35eca37433707116d04e9",
-      "download_count": 193,
+      "download_count": 419,
       "created_at": "2026-12-31T10:10:27Z",
       "updated_at": "2026-12-31T10:10:43Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-386-glibc.tar.gz"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 29969908,
       "digest": "sha256:0db4a21d77f3a9d72647bd3fd48d877dee22e6679ae52389e15cf79100781230",
-      "download_count": 34,
+      "download_count": 55,
       "created_at": "2026-12-31T10:10:27Z",
       "updated_at": "2026-12-31T10:10:30Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-386-musl.tar.gz"
@@ -1291,7 +1291,7 @@
       "state": "uploaded",
       "size": 24389207,
       "digest": "sha256:8e72f02ec9487db08f8df8d64cf82f5a222ef1368ece578366ff7a5c80ff0642",
-      "download_count": 33,
+      "download_count": 46,
       "created_at": "2026-12-31T10:10:29Z",
       "updated_at": "2026-12-31T10:10:31Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-386-softfloat.tar.gz"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 24380769,
       "digest": "sha256:a30f328d8f746cb9929d4dff5b432b82a2b5a4577f59bbef6307b996505c2a1a",
-      "download_count": 39,
+      "download_count": 55,
       "created_at": "2026-12-31T10:10:30Z",
       "updated_at": "2026-12-31T10:10:32Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-386.tar.gz"
@@ -1363,7 +1363,7 @@
       "state": "uploaded",
       "size": 31174148,
       "digest": "sha256:e2504039a443c5922d0f0abfd3f69f66ffc1dfca917e2affe1bd6d5cc86b2c66",
-      "download_count": 399,
+      "download_count": 777,
       "created_at": "2026-12-31T10:10:30Z",
       "updated_at": "2026-12-31T10:10:47Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-amd64-glibc.tar.gz"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 31199985,
       "digest": "sha256:a80076c89e8f9fcd49c74cf8a75e3a4625fe5d0e8061d65780fba3be595e4d55",
-      "download_count": 1432,
+      "download_count": 2677,
       "created_at": "2026-12-31T10:10:32Z",
       "updated_at": "2026-12-31T10:10:47Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-amd64-musl.tar.gz"
@@ -1435,7 +1435,7 @@
       "state": "uploaded",
       "size": 30331619,
       "digest": "sha256:330664c1c5e10594ca2800a92365459afff3edaf1fae23d8231704f9c136bdb6",
-      "download_count": 9022,
+      "download_count": 20388,
       "created_at": "2026-12-31T10:10:32Z",
       "updated_at": "2026-12-31T10:10:46Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-amd64.tar.gz"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 28467309,
       "digest": "sha256:c94f35f3164f5aab22e432fa737ed20040556be186f7d1243f7000cde71794fb",
-      "download_count": 158,
+      "download_count": 327,
       "created_at": "2026-12-31T10:10:40Z",
       "updated_at": "2026-12-31T10:10:53Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-arm64-glibc.tar.gz"
@@ -1507,7 +1507,7 @@
       "state": "uploaded",
       "size": 28505210,
       "digest": "sha256:8ce379c657fb5122ca6bc1482064908913c44bebb289b3f993f2371e387300fd",
-      "download_count": 946,
+      "download_count": 1883,
       "created_at": "2026-12-31T10:10:43Z",
       "updated_at": "2026-12-31T10:10:45Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-arm64-musl.tar.gz"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 27867320,
       "digest": "sha256:7575d2f2cbf7b94a69d3d2d14e7c999eb1f26ead5b8fed0679e3170a0fe70b6b",
-      "download_count": 637,
+      "download_count": 1505,
       "created_at": "2026-12-31T10:10:46Z",
       "updated_at": "2026-12-31T10:10:48Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-arm64.tar.gz"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 23984669,
       "digest": "sha256:031ce673e07ae79acce39d6c8f7ad1c39ebe0974688754ed8203b47ffb466e22",
-      "download_count": 39,
+      "download_count": 65,
       "created_at": "2026-12-31T10:10:47Z",
       "updated_at": "2026-12-31T10:11:04Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-armv5.tar.gz"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 23975456,
       "digest": "sha256:433376a7bfc2024b750255bfecdd8b8071e2f65bfc6d4b19d1c69360d8f71b93",
-      "download_count": 35,
+      "download_count": 47,
       "created_at": "2026-12-31T10:10:47Z",
       "updated_at": "2026-12-31T10:10:49Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-armv6.tar.gz"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 28654834,
       "digest": "sha256:cf3388410aaaf66709ddbdb998b335d6a061e4dde650f5d9ecc31be7017b7c48",
-      "download_count": 65,
+      "download_count": 106,
       "created_at": "2026-12-31T10:10:48Z",
       "updated_at": "2026-12-31T10:10:51Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-armv7-glibc.tar.gz"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 28683020,
       "digest": "sha256:68aa2d3dfabb7e556664e0bec9c6d2cb58279e37598afee3b622dcaebf628449",
-      "download_count": 212,
+      "download_count": 397,
       "created_at": "2026-12-31T10:10:48Z",
       "updated_at": "2026-12-31T10:10:50Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-armv7-musl.tar.gz"
@@ -1723,7 +1723,7 @@
       "state": "uploaded",
       "size": 23945955,
       "digest": "sha256:9ccee188c5dd4657349b4d238c9fc343b999f1cf0684ec1281d626ccfa09a9f8",
-      "download_count": 133,
+      "download_count": 231,
       "created_at": "2026-12-31T10:10:49Z",
       "updated_at": "2026-12-31T10:11:04Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-armv7.tar.gz"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 30012001,
       "digest": "sha256:a1abe69202d237c69611e6ca6b1188ca48eb51de5429ec54c516b2247671e33d",
-      "download_count": 34,
+      "download_count": 47,
       "created_at": "2026-12-31T10:10:50Z",
       "updated_at": "2026-12-31T10:11:16Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-loong64-glibc.tar.gz"
@@ -1795,7 +1795,7 @@
       "state": "uploaded",
       "size": 30048732,
       "digest": "sha256:d01bc0f27ecfef70c0e029b945c2d808c4523c08f1a466b434d4d7d07eae9f17",
-      "download_count": 31,
+      "download_count": 44,
       "created_at": "2026-12-31T10:10:54Z",
       "updated_at": "2026-12-31T10:11:08Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-loong64-musl.tar.gz"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 24677154,
       "digest": "sha256:3103039f68dd0c716cd7c2256c5e54fe55bdcf1f6940584ab74a551306090a33",
-      "download_count": 32,
+      "download_count": 46,
       "created_at": "2026-12-31T10:10:54Z",
       "updated_at": "2026-12-31T10:10:56Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-loong64.tar.gz"
@@ -1867,7 +1867,7 @@
       "state": "uploaded",
       "size": 23268690,
       "digest": "sha256:8d4b332135d536c47916dc3590d2721cd37a45169228b6aaa76878520619923b",
-      "download_count": 37,
+      "download_count": 53,
       "created_at": "2026-12-31T10:10:56Z",
       "updated_at": "2026-12-31T10:10:58Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-mips-softfloat.tar.gz"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 22645155,
       "digest": "sha256:f3e1788fdb4dee4cd63937df98de500d2a7eaa0026ae4d2f2305d676752ccb06",
-      "download_count": 32,
+      "download_count": 44,
       "created_at": "2026-12-31T10:10:58Z",
       "updated_at": "2026-12-31T10:11:02Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-mips64-softfloat.tar.gz"
@@ -1939,7 +1939,7 @@
       "state": "uploaded",
       "size": 27948547,
       "digest": "sha256:e73f3e16135d7eda72d6bb2212903501e4f9428e87c9c8fbef97a50369c9d01b",
-      "download_count": 36,
+      "download_count": 48,
       "created_at": "2026-12-31T10:11:02Z",
       "updated_at": "2026-12-31T10:11:15Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-mips64le-glibc.tar.gz"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 22138427,
       "digest": "sha256:bee14d34249d6b9da574d981b18c626f15f446d1d280cae147ffe1a07cc995c0",
-      "download_count": 33,
+      "download_count": 45,
       "created_at": "2026-12-31T10:11:04Z",
       "updated_at": "2026-12-31T10:11:06Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-mips64le-softfloat.tar.gz"
@@ -2011,7 +2011,7 @@
       "state": "uploaded",
       "size": 22129751,
       "digest": "sha256:ba68c1b0f89a94ea6a0907fe3105cf63c2bbf847cc9327f8e95db2bbf85f0a77",
-      "download_count": 32,
+      "download_count": 44,
       "created_at": "2026-12-31T10:11:05Z",
       "updated_at": "2026-12-31T10:11:06Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-mips64le.tar.gz"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 29059383,
       "digest": "sha256:9d8bf406dea3c6c223a3d6c8bf9c8b4c3aaf04dabd7f92530ff5c4920091decb",
-      "download_count": 33,
+      "download_count": 45,
       "created_at": "2026-12-31T10:11:06Z",
       "updated_at": "2026-12-31T10:11:08Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-mipsle-glibc.tar.gz"
@@ -2083,7 +2083,7 @@
       "state": "uploaded",
       "size": 29072265,
       "digest": "sha256:6fc5f89a0d3f5f7714eabc0cd142b4cc29f508d53f6307b1a9cb5eb9491a186d",
-      "download_count": 68,
+      "download_count": 116,
       "created_at": "2026-12-31T10:11:06Z",
       "updated_at": "2026-12-31T10:11:08Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-mipsle-softfloat-musl.tar.gz"
@@ -2119,7 +2119,7 @@
       "state": "uploaded",
       "size": 22804913,
       "digest": "sha256:53b521ed635b17ecf2302e1a9f64d21491bee6cbe504f87e36424132a246a02a",
-      "download_count": 56,
+      "download_count": 101,
       "created_at": "2026-12-31T10:11:08Z",
       "updated_at": "2026-12-31T10:11:18Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-mipsle-softfloat.tar.gz"
@@ -2155,7 +2155,7 @@
       "state": "uploaded",
       "size": 22809728,
       "digest": "sha256:c06be2af93733f69c4bf92f706268748aa80522db95692bfca61fcc6f98c98ff",
-      "download_count": 34,
+      "download_count": 48,
       "created_at": "2026-12-31T10:11:08Z",
       "updated_at": "2026-12-31T10:11:22Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-mipsle.tar.gz"
@@ -2191,7 +2191,7 @@
       "state": "uploaded",
       "size": 23472593,
       "digest": "sha256:6e70796c6a9eaedda6d903660a96f7cfe524f2127521f617f51269c68dda50af",
-      "download_count": 37,
+      "download_count": 50,
       "created_at": "2026-12-31T10:11:09Z",
       "updated_at": "2026-12-31T10:11:18Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-ppc64le.tar.gz"
@@ -2227,7 +2227,7 @@
       "state": "uploaded",
       "size": 29020802,
       "digest": "sha256:6e284058a97d0f602fe4aa1232eefcc7698db5b60b0c2175e7e144f4646c9369",
-      "download_count": 34,
+      "download_count": 47,
       "created_at": "2026-12-31T10:11:16Z",
       "updated_at": "2026-12-31T10:11:18Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-riscv64-glibc.tar.gz"
@@ -2263,7 +2263,7 @@
       "state": "uploaded",
       "size": 29051570,
       "digest": "sha256:1558cdc6a78ac15f6b9cae56710ea7ecfd9544b3c2a18d5482f8109003d8c233",
-      "download_count": 34,
+      "download_count": 48,
       "created_at": "2026-12-31T10:11:17Z",
       "updated_at": "2026-12-31T10:11:18Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-riscv64-musl.tar.gz"
@@ -2299,7 +2299,7 @@
       "state": "uploaded",
       "size": 24122569,
       "digest": "sha256:8bd4f1bf869d391d2f1544815329bc07097ce9df39a5c9fbc4ce404cbe905286",
-      "download_count": 39,
+      "download_count": 54,
       "created_at": "2026-12-31T10:11:18Z",
       "updated_at": "2026-12-31T10:11:26Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-riscv64.tar.gz"
@@ -2335,7 +2335,7 @@
       "state": "uploaded",
       "size": 25327548,
       "digest": "sha256:ccd01e3dc7b36665c4aac08b5ea1777c5b3d417763da2c06c362a5dbaf953adc",
-      "download_count": 35,
+      "download_count": 48,
       "created_at": "2026-12-31T10:11:19Z",
       "updated_at": "2026-12-31T10:11:20Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-linux-s390x.tar.gz"
@@ -2371,7 +2371,7 @@
       "state": "uploaded",
       "size": 24433171,
       "digest": "sha256:0ecc535c5613cec9a32aba4a43a0a8c19366571395a23501d4b80fceb6eac868",
-      "download_count": 55,
+      "download_count": 79,
       "created_at": "2026-12-31T10:11:19Z",
       "updated_at": "2026-12-31T10:11:20Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-windows-386-legacy-windows-7.zip"
@@ -2407,7 +2407,7 @@
       "state": "uploaded",
       "size": 25091713,
       "digest": "sha256:8092305cb9036bb0675d3436b2cd58d2eba5b5a6e42fc1917f4ac324884163cf",
-      "download_count": 88,
+      "download_count": 173,
       "created_at": "2026-12-31T10:11:19Z",
       "updated_at": "2026-12-31T10:11:21Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-windows-386.zip"
@@ -2443,7 +2443,7 @@
       "state": "uploaded",
       "size": 25406735,
       "digest": "sha256:2aac22f4936b6c1b4d321e71b0ab1cd55d917f0f89b02c8e80ea975104e9f91f",
-      "download_count": 106,
+      "download_count": 261,
       "created_at": "2026-12-31T10:11:21Z",
       "updated_at": "2026-12-31T10:11:35Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-windows-amd64-legacy-windows-7.zip"
@@ -2479,7 +2479,7 @@
       "state": "uploaded",
       "size": 31412280,
       "digest": "sha256:1f26cda2c91e9b295ca9d19d593bfa31cc42265638c36df7c0d24400d22eab11",
-      "download_count": 20855,
+      "download_count": 42585,
       "created_at": "2026-12-31T10:11:21Z",
       "updated_at": "2026-12-31T10:11:32Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-windows-amd64.zip"
@@ -2515,7 +2515,7 @@
       "state": "uploaded",
       "size": 28075485,
       "digest": "sha256:a83afb55339de1724f2cdffc0a146a68bc74f458bf1bbbf7aded649acadea909",
-      "download_count": 150,
+      "download_count": 285,
       "created_at": "2026-12-31T10:11:21Z",
       "updated_at": "2026-12-31T10:11:23Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box-1.14.13-windows-arm64.zip"
@@ -2551,7 +2551,7 @@
       "state": "uploaded",
       "size": 28317056,
       "digest": "sha256:4cbb4595179e5990bf0fb9a364a5cc85d9617c8cfe6c5dad47148aca1548a480",
-      "download_count": 118,
+      "download_count": 218,
       "created_at": "2026-12-31T10:11:23Z",
       "updated_at": "2026-12-31T10:11:26Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_aarch64.apk"
@@ -2587,7 +2587,7 @@
       "state": "uploaded",
       "size": 27517331,
       "digest": "sha256:96d50acf350c4f6aeaca0f88d9a1e75c7a84c35c5eabc3e15129a21f492c34bf",
-      "download_count": 39,
+      "download_count": 55,
       "created_at": "2026-12-31T10:11:23Z",
       "updated_at": "2026-12-31T10:11:25Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_aarch64.pkg.tar.zst"
@@ -2623,7 +2623,7 @@
       "state": "uploaded",
       "size": 28322589,
       "digest": "sha256:6d0a6b70716d0ae08f217b68e371d6f60acec7f714fd9c461bdb5bfee9e6ee4a",
-      "download_count": 48,
+      "download_count": 72,
       "created_at": "2026-12-31T10:11:25Z",
       "updated_at": "2026-12-31T10:11:27Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_aarch64.rpm"
@@ -2659,7 +2659,7 @@
       "state": "uploaded",
       "size": 30998804,
       "digest": "sha256:f56491532809773ae3db0eac305294e0771de9d2da0f78d2146317ec1914f75f",
-      "download_count": 3039,
+      "download_count": 5822,
       "created_at": "2026-12-31T10:11:26Z",
       "updated_at": "2026-12-31T10:11:28Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_amd64.deb"
@@ -2695,7 +2695,7 @@
       "state": "uploaded",
       "size": 28357568,
       "digest": "sha256:4fdb34d2e63a3fbf52f2298d95ed6e602fbf833167d1d9fd0af4fb85f4aa75a9",
-      "download_count": 253,
+      "download_count": 473,
       "created_at": "2026-12-31T10:11:26Z",
       "updated_at": "2026-12-31T10:11:30Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_arm64.deb"
@@ -2731,7 +2731,7 @@
       "state": "uploaded",
       "size": 23802800,
       "digest": "sha256:e0ad678ddb89e5de474645e6181fadca8725b28c06d829d21cf652821793239f",
-      "download_count": 37,
+      "download_count": 50,
       "created_at": "2026-12-31T10:11:27Z",
       "updated_at": "2026-12-31T10:11:36Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_armel.deb"
@@ -2767,7 +2767,7 @@
       "state": "uploaded",
       "size": 28508110,
       "digest": "sha256:f42ff2fae59a88097eaf01e94aa0b2f7da6132e4a644d4ff19404f174a97c0c2",
-      "download_count": 36,
+      "download_count": 51,
       "created_at": "2026-12-31T10:11:28Z",
       "updated_at": "2026-12-31T10:11:30Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_armhf.deb"
@@ -2803,7 +2803,7 @@
       "state": "uploaded",
       "size": 23743323,
       "digest": "sha256:88cc29528470968d99260824763965a6ee315c16736a29a69c54ec220acb1091",
-      "download_count": 31,
+      "download_count": 42,
       "created_at": "2026-12-31T10:11:30Z",
       "updated_at": "2026-12-31T10:11:32Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_armv6hl.rpm"
@@ -2839,7 +2839,7 @@
       "state": "uploaded",
       "size": 28440680,
       "digest": "sha256:ad0fe515e735112275e9abfd11943fd72e439d1c50ba4297428543d845a068c4",
-      "download_count": 41,
+      "download_count": 61,
       "created_at": "2026-12-31T10:11:31Z",
       "updated_at": "2026-12-31T10:11:41Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_armv7.apk"
@@ -2875,7 +2875,7 @@
       "state": "uploaded",
       "size": 27793171,
       "digest": "sha256:5d71b2cf550468cf7be9d5351f7198007654361069586b336b6c435759afc67d",
-      "download_count": 33,
+      "download_count": 44,
       "created_at": "2026-12-31T10:11:32Z",
       "updated_at": "2026-12-31T10:11:50Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_armv7h.pkg.tar.zst"
@@ -2911,7 +2911,7 @@
       "state": "uploaded",
       "size": 28448914,
       "digest": "sha256:2f5612e1d2e5de6a7ea4a48cb8ad5d9785d274ae4f9675bc3739facf9157e362",
-      "download_count": 30,
+      "download_count": 41,
       "created_at": "2026-12-31T10:11:36Z",
       "updated_at": "2026-12-31T10:11:37Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_armv7hl.rpm"
@@ -2947,7 +2947,7 @@
       "state": "uploaded",
       "size": 29766426,
       "digest": "sha256:6b15e85acdf4a6b8a195c5b8a2d17dfa73345a8df05e402e6d6c8050afd128a8",
-      "download_count": 35,
+      "download_count": 47,
       "created_at": "2026-12-31T10:11:37Z",
       "updated_at": "2026-12-31T10:11:50Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_i386.deb"
@@ -2983,7 +2983,7 @@
       "state": "uploaded",
       "size": 29684672,
       "digest": "sha256:25fff65e14342c09fe86e18e3f94d283deb8a7e04543349c306fc68b0ded7fc7",
-      "download_count": 30,
+      "download_count": 41,
       "created_at": "2026-12-31T10:11:41Z",
       "updated_at": "2026-12-31T10:12:00Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_i386.rpm"
@@ -3019,7 +3019,7 @@
       "state": "uploaded",
       "size": 29800402,
       "digest": "sha256:b999bfae0e682404a0ff3b7d4c02253d829965fa0fd36069ae2f348878025c8a",
-      "download_count": 43,
+      "download_count": 64,
       "created_at": "2026-12-31T10:11:51Z",
       "updated_at": "2026-12-31T10:11:54Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_loongarch64.apk"
@@ -3055,7 +3055,7 @@
       "state": "uploaded",
       "size": 29872606,
       "digest": "sha256:8f19fcab6595a0ae17d5a2ac23539d4da2949ec34efb8adf0576c0148a7ea974",
-      "download_count": 35,
+      "download_count": 48,
       "created_at": "2026-12-31T10:11:38Z",
       "updated_at": "2026-12-31T10:11:40Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_loongarch64.deb"
@@ -3091,7 +3091,7 @@
       "state": "uploaded",
       "size": 29807472,
       "digest": "sha256:a49f7b122bc156ad55daef7673b831a9473d572ffc85068a0b1a3014918c3f91",
-      "download_count": 30,
+      "download_count": 42,
       "created_at": "2026-12-31T10:07:41Z",
       "updated_at": "2026-12-31T10:07:43Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_loongarch64.rpm"
@@ -3127,7 +3127,7 @@
       "state": "uploaded",
       "size": 27722556,
       "digest": "sha256:b20f37161d591ee5972c2ec383144ea508d3d3f8cc9e3c72f46014b7a5620ac9",
-      "download_count": 32,
+      "download_count": 44,
       "created_at": "2026-12-31T10:11:33Z",
       "updated_at": "2026-12-31T10:11:52Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_mips64el.deb"
@@ -3163,7 +3163,7 @@
       "state": "uploaded",
       "size": 27604796,
       "digest": "sha256:622b4de71643fec3ec869c79373864f3521283b4da111c5e6535030a9b6ad485",
-      "download_count": 30,
+      "download_count": 41,
       "created_at": "2026-12-31T10:11:40Z",
       "updated_at": "2026-12-31T10:11:59Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_mips64el.rpm"
@@ -3199,7 +3199,7 @@
       "state": "uploaded",
       "size": 28870550,
       "digest": "sha256:dc03fc40015b63a03842b39b5454b36881034454793ed0a6966976d92727aa16",
-      "download_count": 32,
+      "download_count": 45,
       "created_at": "2026-12-31T10:12:31Z",
       "updated_at": "2026-12-31T10:12:33Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_mipsel.deb"
@@ -3235,7 +3235,7 @@
       "state": "uploaded",
       "size": 28746668,
       "digest": "sha256:5aeba0adef05481612c70d939b7a90c2c30f5c069c2f5b34f53621612db72091",
-      "download_count": 30,
+      "download_count": 41,
       "created_at": "2026-12-31T10:12:19Z",
       "updated_at": "2026-12-31T10:12:28Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_mipsel.rpm"
@@ -3271,7 +3271,7 @@
       "state": "uploaded",
       "size": 23334708,
       "digest": "sha256:aab84f34b44b3058c80fcd24dc6677628a6fcf70161a2bf99cfff7d134eded1b",
-      "download_count": 37,
+      "download_count": 49,
       "created_at": "2026-12-31T10:11:54Z",
       "updated_at": "2026-12-31T10:11:56Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_ppc64el.deb"
@@ -3307,7 +3307,7 @@
       "state": "uploaded",
       "size": 23256186,
       "digest": "sha256:5d1acc6e7b0c423363323373fec5366c46e1c8ccb27d6e03c9dcb80e05230ac5",
-      "download_count": 34,
+      "download_count": 45,
       "created_at": "2026-12-31T10:11:55Z",
       "updated_at": "2026-12-31T10:12:10Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_ppc64le.rpm"
@@ -3343,7 +3343,7 @@
       "state": "uploaded",
       "size": 28894898,
       "digest": "sha256:93f969de6135658bac87523f39fe2694529fa00d94dbba3d4ca0ac41f2b0b937",
-      "download_count": 43,
+      "download_count": 65,
       "created_at": "2026-12-31T10:11:57Z",
       "updated_at": "2026-12-31T10:11:58Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_riscv64.apk"
@@ -3379,7 +3379,7 @@
       "state": "uploaded",
       "size": 28920830,
       "digest": "sha256:177f736a552c3b7e0e1df6af0c4ca36ef8bac830f95eb9b36f4dbc5ae46c9de1",
-      "download_count": 36,
+      "download_count": 49,
       "created_at": "2026-12-31T10:11:59Z",
       "updated_at": "2026-12-31T10:12:12Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_riscv64.deb"
@@ -3415,7 +3415,7 @@
       "state": "uploaded",
       "size": 28899933,
       "digest": "sha256:299946f037c5e9220959af22074519bd1746268b34698b7bcd2cb2b406dfdc65",
-      "download_count": 32,
+      "download_count": 44,
       "created_at": "2026-12-31T10:12:01Z",
       "updated_at": "2026-12-31T10:12:16Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_riscv64.rpm"
@@ -3451,7 +3451,7 @@
       "state": "uploaded",
       "size": 24923886,
       "digest": "sha256:35b020a972c2851ec2478b9e4d80e633a0e7b431fcde99c9d4107f2df9894c33",
-      "download_count": 34,
+      "download_count": 46,
       "created_at": "2026-12-31T10:12:01Z",
       "updated_at": "2026-12-31T10:12:03Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_s390x.deb"
@@ -3487,7 +3487,7 @@
       "state": "uploaded",
       "size": 24848303,
       "digest": "sha256:e17df2ca85616ffab47fcd9e7e1a93f0914c21860ed95aef0827bcd1a069374c",
-      "download_count": 32,
+      "download_count": 43,
       "created_at": "2026-12-31T10:12:03Z",
       "updated_at": "2026-12-31T10:12:05Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_s390x.rpm"
@@ -3523,7 +3523,7 @@
       "state": "uploaded",
       "size": 29678389,
       "digest": "sha256:c88c5f441c11ac725a09a8131f705faf232d6b4a78f6296b35eec31dcee5eaa1",
-      "download_count": 45,
+      "download_count": 65,
       "created_at": "2026-12-31T10:12:03Z",
       "updated_at": "2026-12-31T10:12:15Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_x86.apk"
@@ -3559,7 +3559,7 @@
       "state": "uploaded",
       "size": 30926139,
       "digest": "sha256:d179929c744a63845139d5b21b05274e350a638f0b1fe4d59e9e747a179714cd",
-      "download_count": 63,
+      "download_count": 97,
       "created_at": "2026-12-31T10:12:05Z",
       "updated_at": "2026-12-31T10:12:07Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_x86_64.apk"
@@ -3595,7 +3595,7 @@
       "state": "uploaded",
       "size": 30274069,
       "digest": "sha256:5142bebfa1aed29d617a4fd733df59c9cc3183af03985a965f0eb91237bbca10",
-      "download_count": 50,
+      "download_count": 71,
       "created_at": "2026-12-31T10:12:07Z",
       "updated_at": "2026-12-31T10:12:18Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_x86_64.pkg.tar.zst"
@@ -3631,7 +3631,7 @@
       "state": "uploaded",
       "size": 30933676,
       "digest": "sha256:f3ed799d30e3905e7c9f92ce58ac86621b1aef148da8dbbda29f9433407685cc",
-      "download_count": 198,
+      "download_count": 349,
       "created_at": "2026-12-31T10:12:10Z",
       "updated_at": "2026-12-31T10:12:13Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_linux_x86_64.rpm"
@@ -3667,7 +3667,7 @@
       "state": "uploaded",
       "size": 28316613,
       "digest": "sha256:e37060b9bb275075e518f7e417fc1422f0bbdd00d17b317bbacce4d1ec5728f3",
-      "download_count": 161,
+      "download_count": 299,
       "created_at": "2026-12-31T10:12:13Z",
       "updated_at": "2026-12-31T10:12:15Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_aarch64_cortex-a53.apk"
@@ -3703,7 +3703,7 @@
       "state": "uploaded",
       "size": 28287243,
       "digest": "sha256:0d8cdc4ade70158506d9dce2fd3f35e284f86588432e48c4bfd97ef41fb48bdf",
-      "download_count": 49,
+      "download_count": 90,
       "created_at": "2026-12-31T10:12:13Z",
       "updated_at": "2026-12-31T10:12:15Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_aarch64_cortex-a53.ipk"
@@ -3739,7 +3739,7 @@
       "state": "uploaded",
       "size": 28316615,
       "digest": "sha256:7b5bc3fa61c17363c48bb2096cf49f9b58d4b24e58568c06bfc5900130885332",
-      "download_count": 45,
+      "download_count": 67,
       "created_at": "2026-12-31T10:12:15Z",
       "updated_at": "2026-12-31T10:12:32Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_aarch64_cortex-a72.apk"
@@ -3775,7 +3775,7 @@
       "state": "uploaded",
       "size": 28287265,
       "digest": "sha256:0c907a4ccc17fb3c123175097a045b8c102300fbadec27c98cd1a0cbb3dced21",
-      "download_count": 30,
+      "download_count": 42,
       "created_at": "2026-12-31T10:12:15Z",
       "updated_at": "2026-12-31T10:12:24Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_aarch64_cortex-a72.ipk"
@@ -3811,7 +3811,7 @@
       "state": "uploaded",
       "size": 28316612,
       "digest": "sha256:68374733efa79a841d1c0d57fdf89097a2641d5c9297c52ef0004eaf5f537890",
-      "download_count": 46,
+      "download_count": 67,
       "created_at": "2026-12-31T10:12:17Z",
       "updated_at": "2026-12-31T10:12:18Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_aarch64_cortex-a76.apk"
@@ -3847,7 +3847,7 @@
       "state": "uploaded",
       "size": 28287271,
       "digest": "sha256:63bd324412e0f7f22e79aeda2ff015c4f92517a9ccbac7c3887660966beb04df",
-      "download_count": 30,
+      "download_count": 40,
       "created_at": "2026-12-31T10:12:17Z",
       "updated_at": "2026-12-31T10:12:19Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_aarch64_cortex-a76.ipk"
@@ -3883,7 +3883,7 @@
       "state": "uploaded",
       "size": 28316619,
       "digest": "sha256:68866926d96ed05265822e69c5a794d41ec2951a8c22952aee448fead9de7296",
-      "download_count": 62,
+      "download_count": 100,
       "created_at": "2026-12-31T10:11:52Z",
       "updated_at": "2026-12-31T10:11:54Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_aarch64_generic.apk"
@@ -3919,7 +3919,7 @@
       "state": "uploaded",
       "size": 28287265,
       "digest": "sha256:a34ed56e956904a503db686ef7e4f9b64745529ccb282e39dda6e313c391cba2",
-      "download_count": 39,
+      "download_count": 64,
       "created_at": "2026-12-31T10:12:19Z",
       "updated_at": "2026-12-31T10:12:21Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_aarch64_generic.ipk"
@@ -3955,7 +3955,7 @@
       "state": "uploaded",
       "size": 23736385,
       "digest": "sha256:97143a1772ca514a9949ce50e6ea2ec670cb809c6f82ff4ceca6c788b18fec5a",
-      "download_count": 42,
+      "download_count": 63,
       "created_at": "2026-12-31T10:12:19Z",
       "updated_at": "2026-12-31T10:12:22Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_arm1176jzf-s_vfp.apk"
@@ -3991,7 +3991,7 @@
       "state": "uploaded",
       "size": 23768810,
       "digest": "sha256:c4cc2ac4bca86b62c1dcb8e7354506e335e59570cfc029b6c0435c8285a3e46b",
-      "download_count": 28,
+      "download_count": 38,
       "created_at": "2026-12-31T10:12:23Z",
       "updated_at": "2026-12-31T10:12:24Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_arm1176jzf-s_vfp.ipk"
@@ -4027,7 +4027,7 @@
       "state": "uploaded",
       "size": 23743965,
       "digest": "sha256:a269e4af73d3680c11fb3c756709e824b35deb3f03d5d5a7fbf818a88017214c",
-      "download_count": 45,
+      "download_count": 66,
       "created_at": "2026-12-31T10:12:24Z",
       "updated_at": "2026-12-31T10:12:25Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_arm926ej-s.apk"
@@ -4063,7 +4063,7 @@
       "state": "uploaded",
       "size": 23774629,
       "digest": "sha256:2a988028f34ea76f5299c6403b6d3112e22c8ab1b9265962d7ee29577db6cf29",
-      "download_count": 28,
+      "download_count": 38,
       "created_at": "2026-12-31T10:12:25Z",
       "updated_at": "2026-12-31T10:12:26Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_arm926ej-s.ipk"
@@ -4099,7 +4099,7 @@
       "state": "uploaded",
       "size": 28440453,
       "digest": "sha256:f570b41133cfb3d31947aabaeaadf3c02ae4fc0f87d9510fa5990c816171c84f",
-      "download_count": 46,
+      "download_count": 67,
       "created_at": "2026-12-31T10:12:25Z",
       "updated_at": "2026-12-31T10:12:27Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_cortex-a15_neon-vfpv4.apk"
@@ -4135,7 +4135,7 @@
       "state": "uploaded",
       "size": 28472278,
       "digest": "sha256:3441fd69a26eb98fcd2e1bc4ded3caabaf59378ddd32cdd29a9f10af22fd18bc",
-      "download_count": 30,
+      "download_count": 41,
       "created_at": "2026-12-31T10:12:26Z",
       "updated_at": "2026-12-31T10:12:28Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_cortex-a15_neon-vfpv4.ipk"
@@ -4171,7 +4171,7 @@
       "state": "uploaded",
       "size": 28440464,
       "digest": "sha256:5918109d3301968e6d34f8b95f1c96215c25dc4496a224bd40a0b565f3fb9050",
-      "download_count": 43,
+      "download_count": 64,
       "created_at": "2026-12-31T10:12:27Z",
       "updated_at": "2026-12-31T10:12:29Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_cortex-a5_vfpv4.apk"
@@ -4207,7 +4207,7 @@
       "state": "uploaded",
       "size": 28472255,
       "digest": "sha256:0eaeaa35cc07c156afb198f4d2225aeeeabc3f516251ff2dd78660693ba2e715",
-      "download_count": 29,
+      "download_count": 40,
       "created_at": "2026-12-31T10:12:27Z",
       "updated_at": "2026-12-31T10:12:29Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_cortex-a5_vfpv4.ipk"
@@ -4243,7 +4243,7 @@
       "state": "uploaded",
       "size": 23743984,
       "digest": "sha256:9cf314cbd445473c8f6320b2249e35677080737b7f65a7e5f6d8c51fe04343c9",
-      "download_count": 43,
+      "download_count": 64,
       "created_at": "2026-12-31T10:12:28Z",
       "updated_at": "2026-12-31T10:12:30Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_cortex-a7.apk"
@@ -4279,7 +4279,7 @@
       "state": "uploaded",
       "size": 23774621,
       "digest": "sha256:46e193dcd4fc92a4625405ece27631f84ff4e2debb5220d9a70ac6725a6ed8e1",
-      "download_count": 28,
+      "download_count": 39,
       "created_at": "2026-12-31T10:12:28Z",
       "updated_at": "2026-12-31T10:12:30Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_cortex-a7.ipk"
@@ -4315,7 +4315,7 @@
       "state": "uploaded",
       "size": 28440457,
       "digest": "sha256:31ff5feae591f14eefd7fab6ab34755ce1e94142c26989838f0a6e88203ff5ca",
-      "download_count": 44,
+      "download_count": 65,
       "created_at": "2026-12-31T10:12:29Z",
       "updated_at": "2026-12-31T10:12:31Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_cortex-a7_neon-vfpv4.apk"
@@ -4351,7 +4351,7 @@
       "state": "uploaded",
       "size": 28472276,
       "digest": "sha256:34a0c6d7ea2f3508ecd44b383cc9249d5fa0e2e8261ffc71d349800431ec034a",
-      "download_count": 30,
+      "download_count": 41,
       "created_at": "2026-12-31T10:12:29Z",
       "updated_at": "2026-12-31T10:12:32Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_cortex-a7_neon-vfpv4.ipk"
@@ -4387,7 +4387,7 @@
       "state": "uploaded",
       "size": 28440464,
       "digest": "sha256:98740b049b22a533e6a5507b015695387f4f95aa71394ce6692519f06fd38b17",
-      "download_count": 42,
+      "download_count": 63,
       "created_at": "2026-12-31T10:12:31Z",
       "updated_at": "2026-12-31T10:12:33Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_cortex-a7_vfpv4.apk"
@@ -4423,7 +4423,7 @@
       "state": "uploaded",
       "size": 28472246,
       "digest": "sha256:a4a6067dad0aa7104a4d7d9775e6c22a2f11541cd62934d38d8a3b59b0c1b1d9",
-      "download_count": 29,
+      "download_count": 40,
       "created_at": "2026-12-31T10:12:32Z",
       "updated_at": "2026-12-31T10:12:55Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_cortex-a7_vfpv4.ipk"
@@ -4459,7 +4459,7 @@
       "state": "uploaded",
       "size": 28440463,
       "digest": "sha256:ba052944921ec1215ad57dda0bd02934542d17a42e3ccfa850a76b65f591833a",
-      "download_count": 43,
+      "download_count": 64,
       "created_at": "2026-12-31T10:13:36Z",
       "updated_at": "2026-12-31T10:13:39Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_cortex-a8_vfpv3.apk"
@@ -4495,7 +4495,7 @@
       "state": "uploaded",
       "size": 28472252,
       "digest": "sha256:e79479d16e8ed3afbb6cf6a7241442bde37fb690165dfb71009d782dbd1abe4a",
-      "download_count": 29,
+      "download_count": 39,
       "created_at": "2026-12-31T10:13:36Z",
       "updated_at": "2026-12-31T10:13:39Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_cortex-a8_vfpv3.ipk"
@@ -4531,7 +4531,7 @@
       "state": "uploaded",
       "size": 23743985,
       "digest": "sha256:29e6e60418be77789c2bfc11ae7533a12d77b20825e8cd4733638ad4fc08bd3c",
-      "download_count": 44,
+      "download_count": 65,
       "created_at": "2026-12-31T10:13:36Z",
       "updated_at": "2026-12-31T10:13:52Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_cortex-a9.apk"
@@ -4567,7 +4567,7 @@
       "state": "uploaded",
       "size": 23774629,
       "digest": "sha256:e6083b329a75a916133037684fc4fca3acb8a132203b138e11d0f1fcd78a3212",
-      "download_count": 30,
+      "download_count": 40,
       "created_at": "2026-12-31T10:11:50Z",
       "updated_at": "2026-12-31T10:12:02Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_cortex-a9.ipk"
@@ -4603,7 +4603,7 @@
       "state": "uploaded",
       "size": 28440448,
       "digest": "sha256:c5527eb7aaf0d753ccfb3539559dc37bdd85a54611e2ae7d74e50eee05651726",
-      "download_count": 44,
+      "download_count": 65,
       "created_at": "2026-12-31T10:12:41Z",
       "updated_at": "2026-12-31T10:12:43Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_cortex-a9_neon.apk"
@@ -4639,7 +4639,7 @@
       "state": "uploaded",
       "size": 28472255,
       "digest": "sha256:6f309844a23e6856b933288f04d893d1df64720b29a979dbd4f0bc520128aca6",
-      "download_count": 29,
+      "download_count": 39,
       "created_at": "2026-12-31T10:12:44Z",
       "updated_at": "2026-12-31T10:12:46Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_cortex-a9_neon.ipk"
@@ -4675,7 +4675,7 @@
       "state": "uploaded",
       "size": 28440420,
       "digest": "sha256:836421eb42525d397478a004b37e88b5844725fae5f8090ceea1ba453648e542",
-      "download_count": 44,
+      "download_count": 65,
       "created_at": "2026-12-31T10:12:46Z",
       "updated_at": "2026-12-31T10:12:57Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_cortex-a9_vfpv3-d16.apk"
@@ -4711,7 +4711,7 @@
       "state": "uploaded",
       "size": 28472258,
       "digest": "sha256:b3882ab3aa8c47e2d552354da1caa8e7b2f4d1c72ddaad6fd744bdb8b064aaf8",
-      "download_count": 29,
+      "download_count": 39,
       "created_at": "2026-12-31T10:12:55Z",
       "updated_at": "2026-12-31T10:13:11Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_cortex-a9_vfpv3-d16.ipk"
@@ -4747,7 +4747,7 @@
       "state": "uploaded",
       "size": 23743980,
       "digest": "sha256:7b6c50ec28239f6d08b06aaa252afa432450b53a4a2b20a4311ffcf89dad66db",
-      "download_count": 45,
+      "download_count": 66,
       "created_at": "2026-12-31T10:13:03Z",
       "updated_at": "2026-12-31T10:13:04Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_fa526.apk"
@@ -4783,7 +4783,7 @@
       "state": "uploaded",
       "size": 23774618,
       "digest": "sha256:98473bec123ea39f0163050dc621f36fff534b9719a45ce85d5bb0887841e3c0",
-      "download_count": 28,
+      "download_count": 38,
       "created_at": "2026-12-31T10:13:04Z",
       "updated_at": "2026-12-31T10:13:07Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_fa526.ipk"
@@ -4819,7 +4819,7 @@
       "state": "uploaded",
       "size": 23743988,
       "digest": "sha256:058ad6f78982bac7d75293b1e420c07748c5792951c097e9ea5b1a24067a2e00",
-      "download_count": 43,
+      "download_count": 64,
       "created_at": "2026-12-31T10:13:04Z",
       "updated_at": "2026-12-31T10:13:06Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_xscale.apk"
@@ -4855,7 +4855,7 @@
       "state": "uploaded",
       "size": 23774622,
       "digest": "sha256:f1ce8f0fbfd0813594eca5c401f9967fa8ec9ae80c9d057cfb48486cd7314853",
-      "download_count": 29,
+      "download_count": 39,
       "created_at": "2026-12-31T10:13:07Z",
       "updated_at": "2026-12-31T10:13:25Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_arm_xscale.ipk"
@@ -4891,7 +4891,7 @@
       "state": "uploaded",
       "size": 24120184,
       "digest": "sha256:cf84aba502ed79518ccfb726bbdc1dd57757d374fcdd2d44d55131fa788583b4",
-      "download_count": 41,
+      "download_count": 62,
       "created_at": "2026-12-31T10:13:08Z",
       "updated_at": "2026-12-31T10:13:09Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_i386_pentium-mmx.apk"
@@ -4927,7 +4927,7 @@
       "state": "uploaded",
       "size": 24160560,
       "digest": "sha256:c0e46ecea97bc464ac607d59476c63f26892858111ececb239bb9ef6ec8e9270",
-      "download_count": 26,
+      "download_count": 36,
       "created_at": "2026-12-31T10:13:08Z",
       "updated_at": "2026-12-31T10:13:34Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_i386_pentium-mmx.ipk"
@@ -4963,7 +4963,7 @@
       "state": "uploaded",
       "size": 29677848,
       "digest": "sha256:81944c22ec22b176f0ad9625fa1e02aa3ab899ff1337580cb6af697748b1b5ee",
-      "download_count": 41,
+      "download_count": 62,
       "created_at": "2026-12-31T10:13:10Z",
       "updated_at": "2026-12-31T10:13:11Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_i386_pentium4.apk"
@@ -4999,7 +4999,7 @@
       "state": "uploaded",
       "size": 29721895,
       "digest": "sha256:face19885f2245968d6a4a74a6cc5820465bdd141cc22d1b9a7a064a0f9938d4",
-      "download_count": 26,
+      "download_count": 36,
       "created_at": "2026-12-31T10:13:11Z",
       "updated_at": "2026-12-31T10:13:13Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_i386_pentium4.ipk"
@@ -5035,7 +5035,7 @@
       "state": "uploaded",
       "size": 29800029,
       "digest": "sha256:61ced95e6df3d90a9907e2956de7de6419119f7bfe89d73182183a6050ab4551",
-      "download_count": 40,
+      "download_count": 62,
       "created_at": "2026-12-31T10:13:12Z",
       "updated_at": "2026-12-31T10:13:28Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_loongarch64_generic.apk"
@@ -5071,7 +5071,7 @@
       "state": "uploaded",
       "size": 29739653,
       "digest": "sha256:094d91c3a9bf9e19d4ac461e9c5c93e16fc7747f25877545b9282f8488cdd250",
-      "download_count": 25,
+      "download_count": 37,
       "created_at": "2026-12-31T10:13:12Z",
       "updated_at": "2026-12-31T10:13:14Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_loongarch64_generic.ipk"
@@ -5107,7 +5107,7 @@
       "state": "uploaded",
       "size": 21851607,
       "digest": "sha256:36cf4d7300a8353110aea569dd53de3a177fcc6242274218976b27d72c1a5671",
-      "download_count": 40,
+      "download_count": 61,
       "created_at": "2026-12-31T10:12:22Z",
       "updated_at": "2026-12-31T10:12:24Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mips64el_mips64r2.apk"
@@ -5143,7 +5143,7 @@
       "state": "uploaded",
       "size": 21879643,
       "digest": "sha256:685ba02575c1fd8a2a634891939fe2d81dff2a70e619d2d66bebb1bdc98610a8",
-      "download_count": 25,
+      "download_count": 36,
       "created_at": "2026-12-31T10:12:32Z",
       "updated_at": "2026-12-31T10:12:33Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mips64el_mips64r2.ipk"
@@ -5179,7 +5179,7 @@
       "state": "uploaded",
       "size": 22070111,
       "digest": "sha256:8fe91711bfc2ad0da628e936daa6200d5c487fb6abfaa849550de99e9e722ea4",
-      "download_count": 37,
+      "download_count": 59,
       "created_at": "2026-12-31T10:13:13Z",
       "updated_at": "2026-12-31T10:13:30Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mips64_mips64r2.apk"
@@ -5215,7 +5215,7 @@
       "state": "uploaded",
       "size": 22072716,
       "digest": "sha256:4a4c2dfa46633cb20d608e37f2ee071db8e3da79afdf1bd9693b5193249df6fc",
-      "download_count": 27,
+      "download_count": 37,
       "created_at": "2026-12-31T10:13:14Z",
       "updated_at": "2026-12-31T10:13:16Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mips64_mips64r2.ipk"
@@ -5251,7 +5251,7 @@
       "state": "uploaded",
       "size": 22070124,
       "digest": "sha256:174af1cc14df633f6077657b4c0f785851030320e19992dbded981d2ad6034ec",
-      "download_count": 41,
+      "download_count": 62,
       "created_at": "2026-12-31T10:13:16Z",
       "updated_at": "2026-12-31T10:13:37Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mips64_octeonplus.apk"
@@ -5287,7 +5287,7 @@
       "state": "uploaded",
       "size": 22072720,
       "digest": "sha256:4d1f7d4cda0bffed7f7ada2f1e7140d3e7772bbf060cd1a7970719a97bfc7215",
-      "download_count": 26,
+      "download_count": 36,
       "created_at": "2026-12-31T10:13:26Z",
       "updated_at": "2026-12-31T10:13:36Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mips64_octeonplus.ipk"
@@ -5323,7 +5323,7 @@
       "state": "uploaded",
       "size": 28740685,
       "digest": "sha256:fd2dc089dfd7c15fad993f7e404684b758a2279b6733f7c1e7f03f4c38ccdfb9",
-      "download_count": 42,
+      "download_count": 65,
       "created_at": "2026-12-31T10:12:39Z",
       "updated_at": "2026-12-31T10:12:41Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mipsel_24kc.apk"
@@ -5359,7 +5359,7 @@
       "state": "uploaded",
       "size": 28814967,
       "digest": "sha256:0cf1da6cda94ee8705068f6de6b7d2e6fc06c3d9621c13d8ec23f706c1466554",
-      "download_count": 28,
+      "download_count": 41,
       "created_at": "2026-12-31T10:12:47Z",
       "updated_at": "2026-12-31T10:12:49Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mipsel_24kc.ipk"
@@ -5395,7 +5395,7 @@
       "state": "uploaded",
       "size": 22535596,
       "digest": "sha256:3033d7a8ad12ff4ec2a549fa0edaacb66101b8b0c42021cbdde09feb34449353",
-      "download_count": 38,
+      "download_count": 61,
       "created_at": "2026-12-31T10:12:49Z",
       "updated_at": "2026-12-31T10:13:02Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mipsel_24kc_24kf.apk"
@@ -5431,7 +5431,7 @@
       "state": "uploaded",
       "size": 22585009,
       "digest": "sha256:343591b72b4e86ae77b00527087baf48f453f7c9f46a70660b6ee6aafc07d01d",
-      "download_count": 25,
+      "download_count": 37,
       "created_at": "2026-12-31T10:12:49Z",
       "updated_at": "2026-12-31T10:12:51Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mipsel_24kc_24kf.ipk"
@@ -5467,7 +5467,7 @@
       "state": "uploaded",
       "size": 28740685,
       "digest": "sha256:ab32240f6a37cd0f4e04d355428ca6407695383f8ed31e3b4577f8e76fee6a44",
-      "download_count": 38,
+      "download_count": 61,
       "created_at": "2026-12-31T10:12:52Z",
       "updated_at": "2026-12-31T10:12:54Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mipsel_74kc.apk"
@@ -5503,7 +5503,7 @@
       "state": "uploaded",
       "size": 28814974,
       "digest": "sha256:92c8e62666d3223658055815e76737694fdf9ea9c3f3508143973b845888e50f",
-      "download_count": 26,
+      "download_count": 37,
       "created_at": "2026-12-31T10:12:54Z",
       "updated_at": "2026-12-31T10:13:04Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mipsel_74kc.ipk"
@@ -5539,7 +5539,7 @@
       "state": "uploaded",
       "size": 28740678,
       "digest": "sha256:83c661a59cb6bd062ef41bfcea627d2598df3099af24df285ab05593d7348f86",
-      "download_count": 36,
+      "download_count": 59,
       "created_at": "2026-12-31T10:12:55Z",
       "updated_at": "2026-12-31T10:13:08Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mipsel_mips32.apk"
@@ -5575,7 +5575,7 @@
       "state": "uploaded",
       "size": 28814971,
       "digest": "sha256:b91e8fee1cd35dd9273c30acd8f108a132420886b1c21d4c837a9a69e4bbe0d0",
-      "download_count": 25,
+      "download_count": 37,
       "created_at": "2026-12-31T10:12:58Z",
       "updated_at": "2026-12-31T10:13:12Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mipsel_mips32.ipk"
@@ -5611,7 +5611,7 @@
       "state": "uploaded",
       "size": 22734282,
       "digest": "sha256:a35eb68f3affd55d29640b6e15bde3e5cbfcdd6c3ecae865f630f09df94c4f31",
-      "download_count": 36,
+      "download_count": 59,
       "created_at": "2026-12-31T10:12:32Z",
       "updated_at": "2026-12-31T10:12:36Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mips_24kc.apk"
@@ -5647,7 +5647,7 @@
       "state": "uploaded",
       "size": 22770739,
       "digest": "sha256:918c0d7b81b4f038a203a6dddb455561b63550bdaed19ee744d5b529afee5a74",
-      "download_count": 24,
+      "download_count": 36,
       "created_at": "2026-12-31T10:12:34Z",
       "updated_at": "2026-12-31T10:12:48Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mips_24kc.ipk"
@@ -5683,7 +5683,7 @@
       "state": "uploaded",
       "size": 22734283,
       "digest": "sha256:60efe1cc6abc05560f524cdb08d7300e1bf8b8999f8668b950b2d64a51bdf125",
-      "download_count": 39,
+      "download_count": 61,
       "created_at": "2026-12-31T10:12:34Z",
       "updated_at": "2026-12-31T10:12:47Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mips_4kec.apk"
@@ -5719,7 +5719,7 @@
       "state": "uploaded",
       "size": 22770743,
       "digest": "sha256:088c32445334cd26152fe4e23037e19e66b158965c6aace2828f20121575f90a",
-      "download_count": 25,
+      "download_count": 37,
       "created_at": "2026-12-31T10:12:34Z",
       "updated_at": "2026-12-31T10:12:36Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mips_4kec.ipk"
@@ -5755,7 +5755,7 @@
       "state": "uploaded",
       "size": 22734279,
       "digest": "sha256:0bd63445cd9383883bd38a38d75810ba7594a2458ea454ee850bae09bfb77cb1",
-      "download_count": 37,
+      "download_count": 60,
       "created_at": "2026-12-31T10:12:36Z",
       "updated_at": "2026-12-31T10:12:38Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mips_mips32.apk"
@@ -5791,7 +5791,7 @@
       "state": "uploaded",
       "size": 22770739,
       "digest": "sha256:0c0f84fb4b7e071a8803792f23448fe4a9ccd058ad85e397a98a36513e4bfe4e",
-      "download_count": 26,
+      "download_count": 38,
       "created_at": "2026-12-31T10:12:37Z",
       "updated_at": "2026-12-31T10:12:53Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_mips_mips32.ipk"
@@ -5827,7 +5827,7 @@
       "state": "uploaded",
       "size": 28894424,
       "digest": "sha256:0494ffd8b54d44cb77e31d6e8208ca1232bfcd75149fdcab1019c11e928a5b2b",
-      "download_count": 40,
+      "download_count": 64,
       "created_at": "2026-12-31T10:13:30Z",
       "updated_at": "2026-12-31T10:13:32Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_riscv64_generic.apk"
@@ -5863,7 +5863,7 @@
       "state": "uploaded",
       "size": 28836976,
       "digest": "sha256:b63319aa1476ddd30738fae134372d9b88f3868c5caf998e4afef7c258ba3dff",
-      "download_count": 28,
+      "download_count": 41,
       "created_at": "2026-12-31T10:13:28Z",
       "updated_at": "2026-12-31T10:13:30Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_riscv64_generic.ipk"
@@ -5899,7 +5899,7 @@
       "state": "uploaded",
       "size": 30925770,
       "digest": "sha256:cde8fe5133ef529599a128ba079b919b57e9a3ec45c18fd0137c44f71002eb20",
-      "download_count": 93,
+      "download_count": 140,
       "created_at": "2026-12-31T10:13:30Z",
       "updated_at": "2026-12-31T10:13:48Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_x86_64.apk"
@@ -5935,7 +5935,7 @@
       "state": "uploaded",
       "size": 30934036,
       "digest": "sha256:fa325ced8aa8a11ee4c1f494769d8308e87b6de80f7cdc95ec076c0eb7ebe667",
-      "download_count": 48,
+      "download_count": 74,
       "created_at": "2026-12-31T10:07:21Z",
       "updated_at": "2026-12-31T10:07:23Z",
       "browser_download_url": "https://github.com/SagerNet/sing-box/releases/download/v1.14.13/sing-box_1.14.13_openwrt_x86_64.ipk"
@@ -5946,8 +5946,8 @@
   "body": "## :memo: Release Notes\n\n* Fixes and improvements\n",
   "reactions": {
     "url": "https://api.github.com/repos/SagerNet/sing-box/releases/505195504/reactions",
-    "total_count": 15,
-    "+1": 5,
+    "total_count": 18,
+    "+1": 8,
     "-1": 0,
     "laugh": 2,
     "hooray": 2,
